@@ -25,7 +25,7 @@
       "documentationUrl": "https://abliteratedllm.dev/docs/models",
       "id": "abliteratedllm",
       "logo": "https://models.dev/logos/abliteratedllm.svg",
-      "modelCount": 15,
+      "modelCount": 16,
       "name": "AbliteratedLLM",
       "protocol": "openai",
       "responses": false
@@ -134,7 +134,7 @@
       "documentationUrl": "https://docs.aihubmix.com",
       "id": "aihubmix",
       "logo": "https://models.dev/logos/aihubmix.svg",
-      "modelCount": 160,
+      "modelCount": 169,
       "name": "AIHubMix",
       "responses": false
     },
@@ -214,7 +214,7 @@
       "documentationUrl": "https://www.alibabacloud.com/help/en/model-studio/models",
       "id": "alibaba-cn",
       "logo": "https://models.dev/logos/alibaba-cn.svg",
-      "modelCount": 68,
+      "modelCount": 69,
       "name": "Alibaba (China)",
       "protocol": "openai",
       "responses": false
@@ -455,7 +455,7 @@
       "documentationUrl": "https://api.berget.ai",
       "id": "berget",
       "logo": "https://models.dev/logos/berget.svg",
-      "modelCount": 6,
+      "modelCount": 7,
       "name": "Berget.AI",
       "protocol": "openai",
       "responses": false
@@ -583,7 +583,7 @@
       "documentationUrl": "https://claudin.io",
       "id": "claudinio",
       "logo": "https://models.dev/logos/claudinio.svg",
-      "modelCount": 2,
+      "modelCount": 3,
       "name": "Claudinio",
       "protocol": "openai",
       "responses": false
@@ -603,7 +603,7 @@
       "documentationUrl": "https://cloudcode.one",
       "id": "cloudcode",
       "logo": "https://models.dev/logos/cloudcode.svg",
-      "modelCount": 6,
+      "modelCount": 5,
       "name": "CloudCode.ONE",
       "protocol": "openai",
       "responses": false
@@ -663,7 +663,7 @@
       "documentationUrl": "https://concentrate.ai/docs",
       "id": "concentrate",
       "logo": "https://models.dev/logos/concentrate.svg",
-      "modelCount": 157,
+      "modelCount": 158,
       "name": "Concentrate",
       "protocol": "openai",
       "responses": false
@@ -713,7 +713,7 @@
       "documentationUrl": "https://docs.crusoecloud.com/managed-inference/overview",
       "id": "crusoe",
       "logo": "https://models.dev/logos/crusoe.svg",
-      "modelCount": 11,
+      "modelCount": 14,
       "name": "Crusoe",
       "protocol": "openai",
       "responses": false
@@ -742,7 +742,7 @@
       "documentationUrl": "https://deepinfra.com/models",
       "id": "deepinfra",
       "logo": "https://models.dev/logos/deepinfra.svg",
-      "modelCount": 77,
+      "modelCount": 80,
       "name": "Deep Infra",
       "responses": false
     },
@@ -832,7 +832,7 @@
       "documentationUrl": "https://docs.edenai.co",
       "id": "edenai",
       "logo": "https://models.dev/logos/edenai.svg",
-      "modelCount": 256,
+      "modelCount": 258,
       "name": "Eden AI",
       "protocol": "openai",
       "responses": false
@@ -923,7 +923,7 @@
       "documentationUrl": "https://docs.fortytwo.network/docs/models",
       "id": "fortytwo",
       "logo": "https://models.dev/logos/fortytwo.svg",
-      "modelCount": 1,
+      "modelCount": 2,
       "name": "Fortytwo",
       "protocol": "openai",
       "responses": false
@@ -1080,7 +1080,7 @@
       "documentationUrl": "https://experiments.hetzner.com/docs/inference",
       "id": "hetzner",
       "logo": "https://models.dev/logos/hetzner.svg",
-      "modelCount": 2,
+      "modelCount": 5,
       "name": "Hetzner",
       "protocol": "openai",
       "responses": false
@@ -1141,7 +1141,7 @@
       "documentationUrl": "https://huggingface.co/docs/inference-providers",
       "id": "huggingface",
       "logo": "https://models.dev/logos/huggingface.svg",
-      "modelCount": 127,
+      "modelCount": 105,
       "name": "Hugging Face",
       "protocol": "huggingface",
       "responses": false
@@ -1611,7 +1611,7 @@
       "documentationUrl": "https://docs.lyceum.technology/docs/inference/serverless",
       "id": "lyceum",
       "logo": "https://models.dev/logos/lyceum.svg",
-      "modelCount": 8,
+      "modelCount": 9,
       "name": "Lyceum",
       "protocol": "openai",
       "responses": false
@@ -1671,7 +1671,7 @@
       "documentationUrl": "https://docs.merge.dev/merge-gateway",
       "id": "merge-gateway",
       "logo": "https://models.dev/logos/merge-gateway.svg",
-      "modelCount": 210,
+      "modelCount": 211,
       "name": "Merge Gateway",
       "responses": false
     },
@@ -1804,7 +1804,7 @@
       "documentationUrl": "https://docs.modular.com/models",
       "id": "modular",
       "logo": "https://models.dev/logos/modular.svg",
-      "modelCount": 4,
+      "modelCount": 8,
       "name": "Modular",
       "protocol": "openai",
       "responses": false
@@ -1885,7 +1885,7 @@
       "documentationUrl": "https://docs.nano-gpt.com",
       "id": "nano-gpt",
       "logo": "https://models.dev/logos/nano-gpt.svg",
-      "modelCount": 609,
+      "modelCount": 608,
       "name": "NanoGPT",
       "protocol": "openai",
       "responses": false
@@ -1942,7 +1942,7 @@
     },
     {
       "api": "https://api.nodecode.ai/v1",
-      "documentationUrl": "https://nodecode.ai/docs/models",
+      "documentationUrl": "https://nodecode.ai/docs/cyber",
       "id": "nodecode",
       "logo": "https://models.dev/logos/nodecode.svg",
       "modelCount": 1,
@@ -1986,7 +1986,7 @@
       "documentationUrl": "https://docs.api.nvidia.com/nim/",
       "id": "nvidia",
       "logo": "https://models.dev/logos/nvidia.svg",
-      "modelCount": 41,
+      "modelCount": 43,
       "name": "Nvidia",
       "protocol": "openai",
       "responses": false
@@ -1996,7 +1996,7 @@
       "documentationUrl": "https://oathbreaker.ai/docs",
       "id": "oathbreaker",
       "logo": "https://models.dev/logos/oathbreaker.svg",
-      "modelCount": 2,
+      "modelCount": 5,
       "name": "Oathbreaker AI",
       "protocol": "openai",
       "responses": false
@@ -2100,7 +2100,7 @@
       "documentationUrl": "https://openrouter.ai/models",
       "id": "openrouter",
       "logo": "https://models.dev/logos/openrouter.svg",
-      "modelCount": 374,
+      "modelCount": 373,
       "name": "OpenRouter",
       "protocol": "openai",
       "responses": false
@@ -2371,7 +2371,7 @@
       "documentationUrl": "https://requesty.ai/solution/llm-routing/models",
       "id": "requesty",
       "logo": "https://models.dev/logos/requesty.svg",
-      "modelCount": 179,
+      "modelCount": 210,
       "name": "Requesty",
       "protocol": "openai",
       "responses": false
@@ -2391,7 +2391,7 @@
       "documentationUrl": "https://www.ruapi.ai/pricing?lng=en",
       "id": "ruapi",
       "logo": "https://models.dev/logos/ruapi.svg",
-      "modelCount": 9,
+      "modelCount": 10,
       "name": "RuAPI",
       "protocol": "openai",
       "responses": false
@@ -2469,7 +2469,7 @@
       "documentationUrl": "https://help.sap.com/docs/sap-ai-core",
       "id": "sap-ai-core",
       "logo": "https://models.dev/logos/sap-ai-core.svg",
-      "modelCount": 51,
+      "modelCount": 56,
       "name": "SAP AI Core",
       "responses": false
     },
@@ -3062,7 +3062,7 @@
       "documentationUrl": "https://docs.vivgrid.com/models",
       "id": "vivgrid",
       "logo": "https://models.dev/logos/vivgrid.svg",
-      "modelCount": 45,
+      "modelCount": 46,
       "name": "Vivgrid",
       "protocol": "openai",
       "responses": false
@@ -3073,7 +3073,7 @@
       "documentationUrl": "https://www.volcengine.com/docs/82379/1330310",
       "id": "volcengine",
       "logo": "https://models.dev/logos/volcengine.svg",
-      "modelCount": 17,
+      "modelCount": 18,
       "name": "Volcengine Ark",
       "protocol": "openai",
       "responses": false
@@ -3321,9 +3321,9 @@
     }
   ],
   "source": {
-    "catalogSha256": "3581fef7cefc0b92914a68122dff708dc54377ee18f51eb47f725c0db62ffced",
-    "generatedAt": "2026-11-28T11:49:47Z",
+    "catalogSha256": "6a2137401f507ae60d601df7f4311e9f9156144f4f0a68f9e4a5ed27a282363b",
+    "generatedAt": "2026-11-29T11:58:56Z",
     "repository": "https://github.com/anomalyco/models.dev",
-    "revision": "fabb3f5de3d6505ada8e3b0ca95e820aa8544201"
+    "revision": "47354362d982f98500cd0e9b548f8b795d46b4fc"
   }
 }
