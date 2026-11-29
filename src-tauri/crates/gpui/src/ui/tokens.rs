@@ -7,6 +7,8 @@ pub const SPACE_8: Pixels = px(8.);
 pub const SPACE_12: Pixels = px(12.);
 pub const SPACE_16: Pixels = px(16.);
 pub const SPACE_24: Pixels = px(24.);
+/// Vertical space between visible groups in the native transcript.
+pub const TRANSCRIPT_GROUP_GAP: Pixels = px(28.);
 pub const RADIUS_SMALL: Pixels = px(4.);
 pub const RADIUS_MEDIUM: Pixels = px(8.);
 

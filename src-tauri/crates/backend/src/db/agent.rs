@@ -208,6 +208,9 @@ pub struct AgentConfig {
     pub auto_approve: Option<Vec<String>>,
     pub auto_approve_plan: Option<bool>,
     pub auto_compress: Option<bool>,
+    /// Session-only preference for extending recoverable model-request retries.
+    #[serde(rename = "unlimited_retry", skip_serializing_if = "Option::is_none")]
+    pub unlimited_retry: Option<bool>,
     pub available_tools: Option<Vec<String>>,
     /// Whether the workflow should expose the persistent todo task-tracking tools.
     #[serde(default)]

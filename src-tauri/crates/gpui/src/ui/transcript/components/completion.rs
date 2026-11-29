@@ -6,7 +6,7 @@ use gpui_kit::*;
 
 use crate::{
     accent, danger, success,
-    ui::{file_editor, Icon},
+    ui::{file_editor, tokens::TRANSCRIPT_GROUP_GAP, Icon},
     warning, Observer,
 };
 use chatspeed_gpui::presentation::{
@@ -26,7 +26,6 @@ pub(crate) fn snapshot_card(
     let mut body = v_flex()
         .w_full()
         .min_w_0()
-        .mb_2()
         .rounded(px(8.))
         .border_1()
         .border_color(cx.theme().border)
@@ -212,18 +211,23 @@ pub(crate) fn finish_task_card(
     }
     // A column's default cross-axis stretch would make the press target span the
     // full row. Keep the header in a row so only its icon and label are hit.
-    let mut body = v_flex()
+    let mut completion = v_flex()
         .w_full()
         .min_w_0()
         .gap_2()
-        .when(!view.files.is_empty(), |body| {
-            body.child(task_files_card(view, files_open, on_toggle_files, cx))
-        })
         .child(h_flex().w_full().min_w_0().child(label));
     if open {
         if let Some(cost) = &view.cost {
-            body = body.child(cost_card(cost, cx));
+            completion = completion.child(cost_card(cost, cx));
         }
     }
-    body.into_any_element()
+    v_flex()
+        .w_full()
+        .min_w_0()
+        .gap(TRANSCRIPT_GROUP_GAP)
+        .when(!view.files.is_empty(), |body| {
+            body.child(task_files_card(view, files_open, on_toggle_files, cx))
+        })
+        .child(completion)
+        .into_any_element()
 }

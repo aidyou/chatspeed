@@ -823,6 +823,7 @@ fn quick_actions(
     let can_plan = observer.can_toggle_planning();
     let auto_approve_plan = observer.agent_bool("autoApprovePlan", "auto_approve_plan", false);
     let auto_compress = observer.auto_compress_enabled();
+    let unlimited_retry = observer.unlimited_retry_enabled();
     let final_audit = observer.final_audit_enabled();
     // The runtime ignores the toggle when no final-reviewer child agent can run
     // it; the row has to read as disabled instead of swallowing the click.
@@ -830,7 +831,8 @@ fn quick_actions(
     let active_count = usize::from(planning)
         + usize::from(planning && auto_approve_plan)
         + usize::from(final_audit)
-        + usize::from(auto_compress);
+        + usize::from(auto_compress)
+        + usize::from(unlimited_retry);
     let accent = cx.theme().primary;
     // Vue's `icon-btn`: 2x4 padding with a hover surface, no fixed box.
     let trigger_el = action_capsule("composer-quick-actions")
@@ -868,20 +870,33 @@ fn quick_actions(
         }
         let owner = cx.entity();
         return MenuPopover::new("composer-draft-quick-popover", trigger_el, move |_, _, cx| {
-            let (enabled, can_toggle) = {
+            let (enabled, can_toggle, retry) = {
                 let observer = owner.read(cx);
-                (observer.final_audit_enabled(), observer.can_toggle_final_audit())
+                (observer.final_audit_enabled(), observer.can_toggle_final_audit(), observer.unlimited_retry_enabled())
             };
-            let owner = owner.clone();
+            let colors = OptionColors::new(cx);
+            let audit_owner = owner.clone();
+            let retry_owner = owner.clone();
             v_flex().id("composer-draft-quick-list").w(px(280.)).child(menu_row(
                 "composer-draft-final-audit",
                 "check-circle",
                 t!("final_audit_label").to_string(),
                 t!("final_audit_hint").to_string(),
-                MenuRowStyle::new(OptionColors::new(cx), enabled, false).disabled(!can_toggle),
+                MenuRowStyle::new(colors, enabled, false).disabled(!can_toggle),
                 move |_: &mut Window, cx: &mut App| {
-                    owner.update(cx, |this, cx| {
+                    audit_owner.update(cx, |this, cx| {
                         this.toggle_runtime_preference("finalAudit", cx);
+                    });
+                },
+            )).child(menu_row(
+                "composer-draft-unlimited-retry",
+                "refresh",
+                t!("unlimited_retry").to_string(),
+                t!("unlimited_retry_hint").to_string(),
+                MenuRowStyle::new(colors, retry, false),
+                move |_: &mut Window, cx: &mut App| {
+                    retry_owner.update(cx, |this, cx| {
+                        this.toggle_runtime_preference("unlimited_retry", cx);
                     });
                 },
             ))
@@ -954,6 +969,14 @@ fn quick_actions(
                 move |_: &mut Window, cx: &mut App| {
                     observer_entity.update(cx, |this, cx| {
                         this.toggle_runtime_preference("autoCompress", cx);
+                    });
+                }
+            };
+            let toggle_unlimited_retry = {
+                let observer_entity = observer_entity.clone();
+                move |_: &mut Window, cx: &mut App| {
+                    observer_entity.update(cx, |this, cx| {
+                        this.toggle_runtime_preference("unlimited_retry", cx);
                     });
                 }
             };
@@ -1073,6 +1096,14 @@ fn quick_actions(
                     t!("auto_compress_hint").to_string(),
                     MenuRowStyle::new(colors, auto_compress, false),
                     toggle_auto_compress,
+                ))
+                .child(menu_row(
+                    "composer-quick-unlimited-retry",
+                    "refresh",
+                    t!("unlimited_retry").to_string(),
+                    t!("unlimited_retry_hint").to_string(),
+                    MenuRowStyle::new(colors, unlimited_retry, false),
+                    toggle_unlimited_retry,
                 ))
                 .child(menu_section(
                     t!("approval_level").to_string(),

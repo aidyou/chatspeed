@@ -665,6 +665,7 @@ async fn coordinate(options: Options, mut rx: mpsc::Receiver<Command>, tx: mpsc:
                 allowed_paths,
                 final_audit,
                 inherited_agent_config,
+                unlimited_retry,
             } => {
                 if options.demo {
                     continue;
@@ -680,6 +681,11 @@ async fn coordinate(options: Options, mut rx: mpsc::Receiver<Command>, tx: mpsc:
                         inherited_agent_config,
                     )
                     .await;
+                    let result = match result {
+                        Ok(id) if unlimited_retry => set_unlimited_retry(&options, &id, true)
+                            .await.map(|_| id),
+                        result => result,
+                    };
                     let _ = send(&tx, 0, UpdateKind::WorkflowCreated(result)).await;
                 });
             }
@@ -691,6 +697,7 @@ async fn coordinate(options: Options, mut rx: mpsc::Receiver<Command>, tx: mpsc:
                 allowed_paths,
                 planning_mode,
                 final_audit,
+                unlimited_retry,
             } => {
                 if options.demo {
                     if !send(
@@ -704,7 +711,7 @@ async fn coordinate(options: Options, mut rx: mpsc::Receiver<Command>, tx: mpsc:
                     }
                     continue;
                 }
-                match start_session(&options, agent_id, &prompt, attached_context, metadata, allowed_paths, planning_mode, final_audit).await {
+                match start_session(&options, agent_id, &prompt, attached_context, metadata, allowed_paths, planning_mode, final_audit, unlimited_retry).await {
                     Ok(id) => {
                         if !send(&tx, 0, UpdateKind::Opened(id)).await {
                             return;
@@ -896,6 +903,21 @@ async fn coordinate(options: Options, mut rx: mpsc::Receiver<Command>, tx: mpsc:
                 {
                     return;
                 }
+            }
+            Command::SetUnlimitedRetry { session, enabled } => {
+                if options.demo {
+                    continue;
+                }
+                let options = options.clone();
+                let tx = tx.clone();
+                tokio::spawn(async move {
+                    let result = set_unlimited_retry(&options, &session, enabled).await;
+                    let _ = send(&tx, 0, UpdateKind::SettingsChanged {
+                        session,
+                        key: "unlimited_retry",
+                        result: result.map(|_| ()),
+                    }).await;
+                });
             }
             Command::SetFinalAudit { session, enabled } => {
                 if options.demo {
@@ -1311,6 +1333,17 @@ async fn fetch_default_agent_id(client: &RuntimeClient) -> Result<String, String
         .ok_or_else(|| rust_i18n::t!("agent_placeholder").to_string())
 }
 
+async fn set_unlimited_retry(options: &Options, session: &str, enabled: bool) -> Result<(), String> {
+    native::workflow_command(
+        options,
+        "update_workflow_unlimited_retry",
+        json!({"session_id": session, "unlimited_retry": enabled}),
+        Some(&idempotency_key("unlimited-retry")),
+    )
+    .await
+    .map(|_| ())
+}
+
 async fn start_session(
     options: &Options,
     agent_id: Option<String>,
@@ -1320,6 +1353,7 @@ async fn start_session(
     allowed_paths: Option<Vec<String>>,
     planning_mode: bool,
     final_audit: Option<bool>,
+    unlimited_retry: bool,
 ) -> Result<String, String> {
     let client = native::connect(options)
         .await
@@ -1346,6 +1380,9 @@ async fn start_session(
         .as_str()
         .ok_or_else(|| "runtime returned no session id".to_string())?
         .to_owned();
+    if unlimited_retry {
+        set_unlimited_retry(options, &session_id, true).await?;
+    }
     client
         .post(
             &format!("/control/v1/workflows/{session_id}/start"),
@@ -1500,7 +1537,9 @@ async fn follow_decisions(options: Options, tx: mpsc::Sender<Update>, id: String
                                 }
                                 if let Some(reminder) = WorkflowReminder::from_payload(&event.payload) {
                                     let publish = match &reminder {
-                                        WorkflowReminder::Retry { .. } | WorkflowReminder::Notification { .. } => {
+                                        WorkflowReminder::Retry { .. }
+                                        | WorkflowReminder::RetryCooldown { .. }
+                                        | WorkflowReminder::Notification { .. } => {
                                             reminder_pending = true;
                                             true
                                         }

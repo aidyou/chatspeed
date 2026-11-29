@@ -322,6 +322,7 @@ pub enum Command {
         allowed_paths: Option<Vec<String>>,
         planning_mode: bool,
         final_audit: Option<bool>,
+        unlimited_retry: bool,
     },
     /// Changes only the workflow's authorized roots, including in a live session.
     SetAllowedPaths {
@@ -334,6 +335,7 @@ pub enum Command {
         allowed_paths: Option<Value>,
         final_audit: Option<bool>,
         inherited_agent_config: Option<String>,
+        unlimited_retry: bool,
     },
     /// Lists one directory for the authorized-path tree.
     ListDir {
@@ -368,6 +370,11 @@ pub enum Command {
     },
     /// Toggles automatic rollup compression for the workflow.
     SetAutoCompress {
+        session: String,
+        enabled: bool,
+    },
+    /// Toggles additional model retry batches for this session.
+    SetUnlimitedRetry {
         session: String,
         enabled: bool,
     },
@@ -463,6 +470,7 @@ pub(crate) fn workflow_error_detail(detail: &str) -> Option<&str> {
 /// Small presentation updates from the subscription that stays live while switching chats.
 pub enum WorkflowReminder {
     Retry { attempt: u64, total: u64, seconds: u32, kind: String, summary: String },
+    RetryCooldown { total: u64, retry_at_ms: u64 },
     Notification { warning: bool, message: String },
     Activity,
     EndRetry,
@@ -471,6 +479,11 @@ pub enum WorkflowReminder {
 impl WorkflowReminder {
     pub fn from_payload(event: &Value) -> Option<Self> {
         match event["type"].as_str()? {
+            "retry_cooldown" => {
+                let total = event["total_attempts"].as_u64()?;
+                let retry_at_ms = event["retry_at_ms"].as_u64()?;
+                (total > 0 && retry_at_ms > 0).then_some(Self::RetryCooldown { total, retry_at_ms })
+            }
             "retry_status" => {
                 let seconds = u32::try_from(event["next_retry_in_seconds"].as_u64()?).ok()?;
                 if seconds == 0 {
@@ -499,7 +512,9 @@ impl WorkflowReminder {
                 let message = workflow_error_detail(event["message"].as_str()?)?;
                 Some(Self::Notification { warning, message: message.chars().take(4096).collect() })
             }
-            "state" if event["state"].as_str().is_some_and(|state| crate::chimes::terminal(state) || state == "stopped") => Some(Self::EndRetry),
+            "state" if event["state"].as_str().is_some_and(|state| {
+                crate::chimes::terminal(state) || matches!(state, "stopping" | "stopped")
+            }) => Some(Self::EndRetry),
             "chunk" | "reasoning_chunk" if event["content"].as_str().is_some_and(crate::presentation::has_visible_text) => Some(Self::Activity),
             "message" if matches!(event["role"].as_str(), Some("assistant" | "tool"))
                 && event["metadata"]["ui_visibility"] != "hide"

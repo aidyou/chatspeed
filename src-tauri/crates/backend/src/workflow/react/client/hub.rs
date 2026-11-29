@@ -211,7 +211,18 @@ impl SessionEventBroker {
         });
 
         let replay = match after_sequence {
-            None => Vec::new(),
+            // A fresh GPUI subscription needs the active cooldown even if it
+            // opened after the event. Do not replay historical chat activity.
+            None => stream.ring.iter().rev().find(|envelope| matches!(
+                envelope.payload,
+                GatewayPayload::RetryCooldown { .. }
+                    | GatewayPayload::RetryStatus { .. }
+                    | GatewayPayload::State { .. }
+            )).filter(|envelope| matches!(
+                envelope.payload,
+                GatewayPayload::RetryCooldown { retry_at_ms, .. }
+                    if retry_at_ms > chrono::Utc::now().timestamp_millis()
+            )).cloned().into_iter().collect(),
             Some(after) => {
                 if stream.ring.is_empty() {
                     // The cursor is valid for this instance but the session
@@ -605,6 +616,23 @@ mod tests {
         let live = subscription.rx.recv().await.unwrap();
         assert_eq!(live.sequence, 2);
         assert!(matches!(&live.payload, GatewayPayload::Chunk { content } if content == "three"));
+    }
+
+    #[tokio::test]
+    async fn retry_cooldown_replays_to_fresh_subscriber_until_stopped() {
+        let broker = SessionEventBroker::new("instance-a".into());
+        broker.publish("s1", GatewayPayload::RetryCooldown {
+            total_attempts: 10,
+            retry_at_ms: chrono::Utc::now().timestamp_millis() + 300_000,
+        }).await;
+        let subscription = broker.subscribe("s1", None).await.unwrap();
+        assert!(matches!(subscription.replay.as_slice(), [StreamEnvelope { payload: GatewayPayload::RetryCooldown { total_attempts: 10, .. }, .. }]));
+        assert!(broker.subscribe("s2", None).await.unwrap().replay.is_empty());
+        broker.publish("s1", GatewayPayload::State {
+            state: crate::workflow::react::types::WorkflowState::Stopping,
+            wait_reason: None,
+        }).await;
+        assert!(broker.subscribe("s1", None).await.unwrap().replay.is_empty());
     }
 
     #[tokio::test]

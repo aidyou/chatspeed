@@ -184,6 +184,11 @@ pub enum GatewayPayload {
         #[serde(default, skip_serializing_if = "Option::is_none")]
         error_summary: Option<String>,
     },
+    /// A live model request has exhausted its current batch, but is not terminal.
+    RetryCooldown {
+        total_attempts: u32,
+        retry_at_ms: i64,
+    },
     /// Context compression status notification
     CompressionStatus {
         is_compressing: bool,

@@ -5119,11 +5119,6 @@ async fn workflow_stop_for_shutdown_core(
     }
 
     interrupt_openai_session(chat_state, &session_id).await;
-    // Shutdown enumerates the complete live registry itself. Recursive cleanup
-    // uses user-stop signals and would cancel a child's unanswered interaction.
-    if !runtime_shutdown {
-        cleanup_owned_background_resources(&session_id, chat_state).await;
-    }
 
     // Keep stop as a runtime signal only.
     // Terminal persistence and session cleanup should happen on the executor's
@@ -5137,6 +5132,22 @@ async fn workflow_stop_for_shutdown_core(
         "runtime_shutdown": runtime_shutdown,
     })
     .to_string();
+    if !runtime_shutdown {
+        // Publish stopping before the executor can consume the signal and publish cancelled.
+        let _ = workflow_manager.update_session_status(&session_id, ManagedSessionStatus::Stopping);
+        state
+            .update_workflow_status(&session_id, &WorkflowState::Stopping.to_string())
+            .map_err(|e| e.to_string())?;
+        let _ = gateway_arc
+            .send(
+                &session_id,
+                crate::workflow::react::types::GatewayPayload::State {
+                    state: WorkflowState::Stopping,
+                    wait_reason: None,
+                },
+            )
+            .await;
+    }
     let delivery = gateway_arc
         .inject_input(&session_id, stop_signal.clone())
         .await
@@ -5152,21 +5163,12 @@ async fn workflow_stop_for_shutdown_core(
         });
     match delivery {
         Ok(_) => {
+            // Wake the main executor before cleaning up descendants. A child's
+            // cleanup may block, and must not delay cancelling a model cooldown.
+            // Runtime shutdown enumerates the live registry separately to preserve
+            // each child's recoverable waits.
             if !runtime_shutdown {
-                let _ = workflow_manager
-                    .update_session_status(&session_id, ManagedSessionStatus::Stopping);
-                let _ = gateway_arc
-                    .send(
-                        &session_id,
-                        crate::workflow::react::types::GatewayPayload::State {
-                            state: WorkflowState::Stopping,
-                            wait_reason: None,
-                        },
-                    )
-                    .await;
-                state
-                    .update_workflow_status(&session_id, &WorkflowState::Stopping.to_string())
-                    .map_err(|e| e.to_string())?;
+                cleanup_owned_background_resources(&session_id, chat_state).await;
             }
             // Do not return until the live session is no longer considered active.
             // Frontend-only stop flags are lost on reload, so stop must reconcile
@@ -5277,7 +5279,7 @@ pub(crate) async fn get_workflow_events_core(
 /// The daemon rejects any other name before executing a handler, so an
 /// arbitrary path segment can never select an unintended code path.
 #[cfg(not(feature = "desktop"))]
-pub(crate) const WORKFLOW_COMMANDS: [&str; 34] = [
+pub(crate) const WORKFLOW_COMMANDS: [&str; 35] = [
     "delete_workflow",
     "delete_last_workflow_message",
     "workflow_begin_new_context_frame",
@@ -5298,6 +5300,7 @@ pub(crate) const WORKFLOW_COMMANDS: [&str; 34] = [
     "get_workflow_session_key",
     "update_workflow_final_audit",
     "update_workflow_auto_compress",
+    "update_workflow_unlimited_retry",
     "update_workflow_personality",
     "update_workflow_model_config",
     "update_workflow_skills_config",
@@ -5403,6 +5406,13 @@ struct FinalAuditParams {
 struct AutoCompressParams {
     session_id: String,
     auto_compress: bool,
+}
+
+#[derive(Deserialize)]
+#[cfg(not(feature = "desktop"))]
+struct UnlimitedRetryParams {
+    session_id: String,
+    unlimited_retry: bool,
 }
 
 #[derive(Deserialize)]
@@ -6456,6 +6466,9 @@ pub(crate) async fn update_workflow_agent_config_core(
 
     let mut normalized_config = AgentConfig::from_json(&agent_config)
         .ok_or_else(|| ApplicationError::invalid_input("Invalid agent config JSON"))?;
+    // Only the dedicated runtime command owns this session preference.
+    normalized_config.unlimited_retry = AgentConfig::from_json(&previous_config_json)
+        .and_then(|config| config.unlimited_retry);
     {
         let workflow = svc
             .main_store
@@ -6904,6 +6917,15 @@ pub(crate) async fn workflow_command_core(
             update_workflow_auto_compress_core(svc, p.session_id, p.auto_compress)
                 .await
                 .map(|_| json!({}))
+        }
+        "update_workflow_unlimited_retry" => {
+            let p: UnlimitedRetryParams = parse_command_params(params)?;
+            if !svc.main_store.set_workflow_unlimited_retry(&p.session_id, p.unlimited_retry)
+                .map_err(|error| ApplicationError::internal(error.to_string()))?
+            {
+                return Err(ApplicationError::not_found(format!("Workflow {} not found", p.session_id)));
+            }
+            Ok(json!({}))
         }
         "update_workflow_personality" => {
             let p: PersonalityParams = parse_command_params(params)?;

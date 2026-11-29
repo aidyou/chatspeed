@@ -302,6 +302,8 @@ remove_attachment: "移除附件"
 resume_agent_missing: 该工作流没有已保存的智能体。
 resume_runtime_unavailable: 无法连接运行时以继续工作流。
 retry_classified: "正在重试（%{kind}）%{summary}：第 %{attempt}/%{total} 次，等待 %{seconds} 秒..."
+retry_cooldown: "本轮 %{total} 次请求均失败，%{time} 后开始下一轮。"
+retry_cooldown_disabled: "已关闭无限重试。%{time} 后结束等待，不再重试。"
 retry_rate_limited: "请求频率过快，正在重试 (第 %{attempt}/%{total} 次)，等待 %{seconds} 秒..."
 rewind_confirm: 确定移除最近一步并回退会话吗？
 rewind_done: 已回退会话
@@ -515,6 +517,8 @@ turn_delivery_unconfirmed: "发送结果未确认"
 unit_hour: 小时
 unit_minute: 分
 unit_second: 秒
+unlimited_retry: 无限重试
+unlimited_retry_hint: "遇到可恢复的模型请求错误时，每轮间隔 5 分钟"
 unpin: 取消置顶
 untitled: 未命名工作流
 warning: 警告

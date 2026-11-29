@@ -1016,6 +1016,7 @@ impl WorkflowExecutor {
                 .and_then(|tools| serde_json::from_str(tools).ok()),
             auto_approve_plan: preserved_config.and_then(|config| config.auto_approve_plan),
             auto_compress: Some(self.auto_compress_enabled),
+            unlimited_retry: preserved_config.and_then(|config| config.unlimited_retry),
             available_tools: self
                 .agent_config
                 .available_tools

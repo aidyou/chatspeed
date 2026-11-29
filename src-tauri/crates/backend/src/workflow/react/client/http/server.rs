@@ -5069,6 +5069,71 @@ mod tests {
     }
 
     #[tokio::test]
+    async fn workflow_stop_reaches_executor_while_owned_cleanup_is_blocked() {
+        use crate::workflow::react::engine::ReActExecutor;
+        use crate::workflow::react::error::WorkflowEngineError;
+        use crate::workflow::react::orchestrator::{BackgroundTask, BACKGROUND_TASKS};
+        use crate::workflow::react::types::WorkflowState;
+        use tokio::sync::{Mutex as AsyncMutex, Notify};
+
+        struct BlockedCleanup { entered: Notify, release: Notify }
+
+        #[async_trait::async_trait]
+        impl SubAgentFactory for BlockedCleanup {
+            async fn cleanup_session(&self, _session_id: &str, _source: &str) {
+                self.entered.notify_one();
+                self.release.notified().await;
+            }
+
+            async fn create_executor(
+                &self, _agent_id: &str, _session_id: &str, _task: &str,
+                _subagent_type: &str, _parent_session_id: Option<&str>,
+            ) -> Result<Arc<AsyncMutex<dyn ReActExecutor>>, WorkflowEngineError> {
+                unreachable!("this fixture only cleans up an existing child")
+            }
+        }
+
+        let (app, _env) = spawn_test_app().await;
+        let agent_id = "agent-stop-order";
+        insert_agent(&app, agent_id).await;
+        let session_id = app.svc.create_workflow(WorkflowCreateRequest {
+            user_query: None, agent_id: agent_id.into(), allowed_paths: None,
+            auto_approve_plan: None, final_audit: None, inherited_agent_config: None,
+        }).await.unwrap();
+        app.store.update_workflow_status(&session_id, &WorkflowState::Paused.to_string()).unwrap();
+        app.svc.workflow_start(WorkflowStartRequest {
+            session_id: session_id.clone(), agent_id: agent_id.into(), initial_prompt: None,
+            initial_metadata: None, initial_attached_context: None, planning_mode: None,
+        }).await.unwrap();
+        let executor = app.svc.workflow_manager.get_executor(&session_id).unwrap();
+        let cleanup = Arc::new(BlockedCleanup { entered: Notify::new(), release: Notify::new() });
+        let child_id = format!("{session_id}-child");
+        let (child_tx, _child_rx) = tokio::sync::mpsc::channel(1);
+        WorkflowManager::register_session_signal_tx(child_id.clone(), child_tx);
+        BACKGROUND_TASKS.insert(child_id, BackgroundTask::SubAgent {
+            owner_session_id: Some(session_id.clone()), executor,
+            lifecycle_factory: Some(cleanup.clone()), output_accessible: true,
+        });
+
+        let svc = app.svc.clone();
+        let id = session_id.clone();
+        let stopping = tokio::spawn(async move { svc.workflow_stop(&id).await });
+        tokio::time::timeout(Duration::from_secs(3), cleanup.entered.notified()).await.unwrap();
+        let cancelled = tokio::time::timeout(Duration::from_secs(3), async {
+            loop {
+                if app.store.get_workflow(&session_id).unwrap().unwrap().status == "cancelled" {
+                    break;
+                }
+                tokio::time::sleep(Duration::from_millis(10)).await;
+            }
+        }).await;
+        cleanup.release.notify_one();
+        stopping.await.unwrap().unwrap();
+        assert!(cancelled.is_ok(), "main executor must cancel before child cleanup finishes");
+        app.handle.shutdown();
+    }
+
+    #[tokio::test]
     async fn unauthorized_requests_are_rejected_with_stable_errors() {
         let (app, _env) = spawn_test_app().await;
         let client = client();

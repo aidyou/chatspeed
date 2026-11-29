@@ -302,6 +302,8 @@ remove_attachment: "Remove attachment"
 resume_agent_missing: The workflow has no saved agent.
 resume_runtime_unavailable: Could not connect to the runtime to resume the workflow.
 retry_classified: "Retrying (%{kind})%{summary}: attempt %{attempt}/%{total}, waiting %{seconds} seconds..."
+retry_cooldown: "%{total} attempts failed. Retrying in %{time}."
+retry_cooldown_disabled: "Unlimited retry is off. Waiting %{time} before ending without another retry."
 retry_rate_limited: "Request too fast, retrying (attempt %{attempt}/%{total}), waiting %{seconds} seconds..."
 rewind_confirm: Rewind this conversation by removing its latest step?
 rewind_done: Conversation rewound
@@ -515,6 +517,8 @@ turn_delivery_unconfirmed: "Delivery not confirmed"
 unit_hour: h
 unit_minute: m
 unit_second: s
+unlimited_retry: Unlimited retry
+unlimited_retry_hint: "Wait five minutes between batches of recoverable model failures"
 unpin: Unpin
 untitled: Untitled workflow
 warning: Warning

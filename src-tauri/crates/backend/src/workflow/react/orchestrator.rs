@@ -923,6 +923,7 @@ impl SubAgentFactory for DefaultSubAgentFactory {
                 .and_then(|s| serde_json::from_str(s).ok()),
             auto_approve_plan: None,
             auto_compress: Some(false),
+            unlimited_retry: None,
             available_tools: agent_config
                 .available_tools
                 .as_deref()

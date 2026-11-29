@@ -53,6 +53,7 @@ fn gateway_payload_name(payload: &GatewayPayload) -> &'static str {
         GatewayPayload::TaskCompleted { .. } => "task_completed",
         GatewayPayload::SyncTodo { .. } => "sync_todo",
         GatewayPayload::RetryStatus { .. } => "retry_status",
+        GatewayPayload::RetryCooldown { .. } => "retry_cooldown",
         GatewayPayload::CompressionStatus { .. } => "compression_status",
         GatewayPayload::CompressionApplied { .. } => "compression_applied",
         GatewayPayload::ContextUsage { .. } => "context_usage",

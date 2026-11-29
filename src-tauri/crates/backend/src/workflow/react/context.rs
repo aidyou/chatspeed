@@ -2148,6 +2148,27 @@ impl ContextManager {
         self.messages.iter().skip(start_index).cloned().collect()
     }
 
+    /// Uses durable tool-call metadata, not the compressed projection or assistant text.
+    pub(crate) fn has_submitted_completion_for_current_task(messages: &[WorkflowMessage]) -> bool {
+        messages
+            .iter()
+            .rev()
+            .take_while(|message| {
+                !Self::is_successful_completion_message(message)
+                    && !Self::is_manual_clear_context_message(message)
+            })
+            .any(|message| {
+                message.role == "assistant"
+                    && message.metadata.as_ref()
+                        .and_then(|meta| meta.get("tool_calls"))
+                        .and_then(serde_json::Value::as_array)
+                        .is_some_and(|calls| calls.iter().any(|call| {
+                            call.get("function").unwrap_or(call).get("name")
+                                .and_then(serde_json::Value::as_str) == Some(TOOL_COMPLETE_WORKFLOW)
+                        }))
+            })
+    }
+
     /// Returns the first user request after the last successful complete_workflow.
     /// Falls back to the initial query if the current segment has no user message yet.
     pub fn current_user_request_since_last_completion(&self) -> String {
@@ -5271,6 +5292,38 @@ mod tests {
             segment.last().map(|message| message.role.as_str()),
             Some("user")
         );
+    }
+
+    #[test]
+    fn retry_cooldown_stops_after_structured_completion_until_next_task() {
+        let mut submitted = WorkflowMessage {
+            id: Some(1),
+            session_id: "retry-boundary".into(),
+            role: "assistant".into(),
+            message: "complete_workflow".into(),
+            reasoning: None,
+            message_kind: "content".into(),
+            message_subtype: None,
+            segment_id: 1,
+            source_event_type: None,
+            metadata: None,
+            attached_context: None,
+            step_type: None,
+            step_index: 0,
+            is_error: false,
+            error_type: None,
+            created_at: None,
+        };
+        assert!(!ContextManager::has_submitted_completion_for_current_task(&[submitted.clone()]));
+        submitted.metadata = Some(json!({"tool_calls": [{"function": {"name": TOOL_COMPLETE_WORKFLOW}}]}));
+        let mut observation = submitted.clone();
+        observation.role = "tool".into();
+        for status in ["rejected", "pending_approval"] {
+            observation.metadata = Some(json!({"tool_name": TOOL_COMPLETE_WORKFLOW, "execution_status": status}));
+            assert!(ContextManager::has_submitted_completion_for_current_task(&[submitted.clone(), observation.clone()]));
+        }
+        observation.metadata = Some(json!({"tool_name": TOOL_COMPLETE_WORKFLOW, "execution_status": "completed"}));
+        assert!(!ContextManager::has_submitted_completion_for_current_task(&[submitted, observation]));
     }
 
     #[tokio::test]

@@ -5,7 +5,10 @@
 //! `src/styles/workflow/messages.scss`: a CLI-style tool transcript, grouped
 //! tool activity, collapsible snapshots and delegated-task cards.
 
-use crate::ui::Icon;
+use crate::ui::{
+    tokens::{SPACE_24, TRANSCRIPT_GROUP_GAP},
+    Icon,
+};
 use chatspeed_gpui::components::toast::{Toast, ToastKind};
 mod http_client;
 use chatspeed_gpui::{
@@ -614,6 +617,7 @@ struct RetryCountdown {
     total: u64,
     kind: String,
     summary: String,
+    cooldown: bool,
 }
 
 impl RetryCountdown {
@@ -622,12 +626,19 @@ impl RetryCountdown {
         remaining.as_secs() + u64::from(remaining.subsec_nanos() != 0)
     }
 
-    fn view(&self, now: Instant) -> Option<presentation::AlertView> {
+    fn view(&self, now: Instant, unlimited_retry: bool) -> Option<presentation::AlertView> {
         let seconds = self.remaining(now);
         if seconds == 0 {
             return None;
         }
-        let title = if self.kind == "rate_limited" {
+        let title = if self.cooldown {
+            let time = format!("{:02}:{:02}", seconds / 60, seconds % 60);
+            if unlimited_retry {
+                t!("retry_cooldown", total = self.total, time = time)
+            } else {
+                t!("retry_cooldown_disabled", time = time)
+            }
+        } else if self.kind == "rate_limited" {
             t!("retry_rate_limited", attempt = self.attempt, total = self.total, seconds = seconds)
         } else {
             let summary = if self.summary.is_empty() { String::new() } else { format!(" — {}", self.summary) };
@@ -653,11 +664,28 @@ struct CompressionProgress {
 impl SessionFeedback {
     fn apply_reminder(&mut self, event: WorkflowReminder, received: Instant, through: Option<i64>) {
         match event {
-            WorkflowReminder::Retry { .. } | WorkflowReminder::Notification { .. }
+            WorkflowReminder::Retry { .. }
+            | WorkflowReminder::RetryCooldown { .. }
+            | WorkflowReminder::Notification { .. }
                 if through.is_some() && self.seen_alert > through => return,
+            WorkflowReminder::RetryCooldown { total, retry_at_ms } => {
+                let wall_ms = std::time::SystemTime::now()
+                    .duration_since(std::time::UNIX_EPOCH).unwrap_or_default().as_millis();
+                let remaining = u128::from(retry_at_ms).saturating_sub(wall_ms);
+                if remaining == 0 {
+                    return;
+                }
+                let Some(deadline) = Instant::now().checked_add(Duration::from_millis(remaining as u64)) else { return; };
+                self.retry = Some(RetryCountdown {
+                    received, deadline, attempt: total, total,
+                    kind: String::new(), summary: String::new(), cooldown: true,
+                });
+                self.clear_alert(through);
+                self.notification = None;
+            }
             WorkflowReminder::Retry { attempt, total, seconds, kind, summary } => {
                 let Some(deadline) = received.checked_add(Duration::from_secs(u64::from(seconds))) else { return; };
-                self.retry = Some(RetryCountdown { received, deadline, attempt, total, kind, summary });
+                self.retry = Some(RetryCountdown { received, deadline, attempt, total, kind, summary, cooldown: false });
                 self.clear_alert(through);
                 self.notification = None;
             }
@@ -822,13 +850,13 @@ impl SessionFeedback {
     }
 
     fn view(&self) -> Option<Row> {
-        self.tail_alert(Instant::now()).map(Row::Alert)
+        self.tail_alert(Instant::now(), true).map(Row::Alert)
     }
 
-    fn tail_alert(&self, now: Instant) -> Option<presentation::AlertView> {
+    fn tail_alert(&self, now: Instant, unlimited_retry: bool) -> Option<presentation::AlertView> {
         self.current.clone()
             .or_else(|| self.notification.clone())
-            .or_else(|| self.retry.as_ref()?.view(now))
+            .or_else(|| self.retry.as_ref()?.view(now, unlimited_retry))
     }
 }
 
@@ -962,6 +990,7 @@ struct Observer {
     dir_pending: BTreeSet<String>,
     draft_roots: Option<Vec<String>>,
     draft_final_audit: Option<bool>,
+    draft_unlimited_retry: bool,
     file_editor: ui::file_editor::FileEditor,
     /// The first authorized root opens once per selected workflow, matching
     /// `FileTree.vue`'s mount behaviour.
@@ -1399,6 +1428,7 @@ impl Observer {
             dir_pending: BTreeSet::new(),
             draft_roots: None,
             draft_final_audit: None,
+            draft_unlimited_retry: false,
             file_editor: Default::default(),
             files_auto_expanded: false,
             title_drag: false,
@@ -2340,6 +2370,14 @@ impl Observer {
         self.runtime_preference("autoCompress", "auto_compress")
     }
 
+    fn unlimited_retry_enabled(&self) -> bool {
+        if self.selected.is_none() {
+            self.draft_unlimited_retry
+        } else {
+            self.runtime_preference("unlimited_retry", "unlimited_retry")
+        }
+    }
+
     fn runtime_preference(&self, key: &'static str, snake: &str) -> bool {
         self.selected
             .as_ref()
@@ -2355,6 +2393,9 @@ impl Observer {
         let Some(session) = self.selected.clone() else {
             if key == "finalAudit" {
                 self.draft_final_audit = Some(!self.final_audit_enabled());
+                cx.notify();
+            } else if key == "unlimited_retry" {
+                self.draft_unlimited_retry = !self.draft_unlimited_retry;
                 cx.notify();
             }
             return;
@@ -2372,6 +2413,10 @@ impl Observer {
             "autoCompress" => {
                 let enabled = !self.auto_compress_enabled();
                 (enabled, Command::SetAutoCompress { session, enabled })
+            }
+            "unlimited_retry" => {
+                let enabled = !self.unlimited_retry_enabled();
+                (enabled, Command::SetUnlimitedRetry { session, enabled })
             }
             "finalAudit" => {
                 let enabled = !self.final_audit_enabled();
@@ -2524,6 +2569,7 @@ impl Observer {
                 allowed_paths,
                 final_audit,
                 inherited_agent_config,
+                unlimited_retry: !has_current && self.draft_unlimited_retry,
             })
             .is_err()
         {
@@ -2915,6 +2961,7 @@ impl Observer {
                         allowed_paths: self.draft_roots.clone(),
                         planning_mode: self.planning_mode,
                         final_audit: self.draft_final_audit,
+                        unlimited_retry: self.draft_unlimited_retry,
                     })
                     .is_err()
                 {
@@ -3824,6 +3871,7 @@ impl Observer {
                             self.new_task_inherit = None;
                             self.draft_roots = None;
                             self.draft_final_audit = None;
+                            self.draft_unlimited_retry = false;
                             self.select(id, cx);
                             // The reviewer may have been configured after startup.
                             self.request_catalogue();
@@ -3836,6 +3884,7 @@ impl Observer {
                     self.start_draft = None;
                     self.draft_roots = None;
                     self.draft_final_audit = None;
+                    self.draft_unlimited_retry = false;
                     if self.selected.is_none() {
                         self.select(id, cx);
                     }
@@ -4831,38 +4880,41 @@ impl Observer {
         v_flex()
             .id(group.clone())
             .group(group)
+            .relative()
             .min_w_0()
             .child(message)
             .when(!text.is_empty(), |row| {
-                // Vue reveals the copy action only while the message is hovered.
-                row.child(
-                    h_flex().w_full().justify_end().child(
-                        h_flex()
-                            .id(copy_id)
-                            .items_center()
-                            .gap(px(2.))
-                            .px(px(4.))
-                            .py(px(2.))
-                            .rounded(px(4.))
-                            .cursor_pointer()
-                            .invisible()
-                            .group_hover(hover_group, |style| style.visible())
-                            .text_size(px(11.))
-                            .text_color(color)
-                            .hover(move |style| style.bg(hover).text_color(foreground))
-                            .child(Icon::new(icon).size(12.).color(color))
-                            .child(label)
-                            .on_click(cx.listener(move |this, _, _, cx| {
-                                cx.write_to_clipboard(ClipboardItem::new_string(text.clone()));
-                                if let Ok(mut slot) = this.copy_flash.lock() {
-                                    *slot = Some(CopyFlash {
-                                        key: flash_key,
-                                        at: Instant::now(),
-                                    });
-                                }
-                                cx.notify();
-                            })),
-                    ),
+                // Extend the hover target into the existing gap so the pointer
+                // can reach the copy action. Cancel the padding in the layout.
+                row.pb(SPACE_24).mb(-SPACE_24).child(
+                    h_flex()
+                        .id(copy_id)
+                        .absolute()
+                        .right_0()
+                        .bottom_0()
+                        .h(px(20.))
+                        .items_center()
+                        .gap(px(2.))
+                        .px(px(4.))
+                        .rounded(px(4.))
+                        .cursor_pointer()
+                        .invisible()
+                        .group_hover(hover_group, |style| style.visible())
+                        .text_size(px(11.))
+                        .text_color(color)
+                        .hover(move |style| style.bg(hover).text_color(foreground))
+                        .child(Icon::new(icon).size(12.).color(color))
+                        .child(label)
+                        .on_click(cx.listener(move |this, _, _, cx| {
+                            cx.write_to_clipboard(ClipboardItem::new_string(text.clone()));
+                            if let Ok(mut slot) = this.copy_flash.lock() {
+                                *slot = Some(CopyFlash {
+                                    key: flash_key,
+                                    at: Instant::now(),
+                                });
+                            }
+                            cx.notify();
+                        })),
                 )
             })
             .into_any_element()
@@ -5719,15 +5771,20 @@ impl Observer {
             // The delegated pane reuses the window row renderers, so a child
             // transcript reads exactly like the main one.
             let active = ui::transcript::latest_active_group(rows, running_state(&self.child_model.state));
-            let mut list = v_flex().id("child-history").w_full().min_w_0().p_4().gap_3();
+            let mut list = v_flex()
+                .id("child-history")
+                .w_full()
+                .min_w_0()
+                .p_4()
+                .pb(TRANSCRIPT_GROUP_GAP)
+                .gap(TRANSCRIPT_GROUP_GAP);
             for row in rows.iter().filter(|row| !matches!(row, Row::Alert(_))) {
-                list = list.child(
-                    div()
-                        .w_full()
-                        .min_w_0()
-                        .mb(px(20.))
-                        .child(self.row(row, active, MsgScope::Child, cx)),
-                );
+                list = list.child(div().w_full().min_w_0().child(self.row(
+                    row,
+                    active,
+                    MsgScope::Child,
+                    cx,
+                )));
             }
             if let Some(row) = self.child_feedback.view() {
                 list = list.child(self.row(&row, None, MsgScope::Child, cx));
@@ -6461,7 +6518,8 @@ impl Render for Observer {
             .flex_1()
             .min_h_0()
             .p_4()
-            .gap_3()
+            .pb(TRANSCRIPT_GROUP_GAP)
+            .gap(TRANSCRIPT_GROUP_GAP)
             .track_scroll(&self.timeline_scroll.scroll)
             .overflow_y_scroll()
             .on_scroll(cx.listener(|this, event: &ScrollEvent, _, cx| {
@@ -6507,7 +6565,6 @@ impl Render for Observer {
                     .gap_2()
                     .px_2()
                     .py_1()
-                    .mb_2()
                     .rounded(px(8.))
                     .border_1()
                     .border_dashed()
@@ -6582,8 +6639,8 @@ impl Render for Observer {
             if presentation::row_shown_by_live_child(row, &live_child_tasks) {
                 continue;
             }
-            // Vue separates transcript entries with the medium spacing token.
-            content = content.child(div().w_full().min_w_0().mb(px(20.)).child(self.row(
+            // Measure the content, not the copy action floating in the gap.
+            content = content.child(div().w_full().min_w_0().child(self.row(
                 row,
                 active_group,
                 MsgScope::Main,
@@ -6628,12 +6685,10 @@ impl Render for Observer {
                         .child(div().text_size(px(12.)).text_color(muted).child(hint)),
                 ));
             }
-            let tail = feedback.tail_alert(Instant::now());
+            let tail = feedback.tail_alert(Instant::now(), self.unlimited_retry_enabled());
             for alert in tail.iter().chain(feedback.compression_alert.iter()) {
                 let row = Row::Alert(alert.clone());
-                content = content.child(div().w_full().min_w_0().mb(px(20.)).child(
-                    self.row(&row, None, MsgScope::Main, cx),
-                ));
+                content = content.child(self.row(&row, None, MsgScope::Main, cx));
             }
         }
 
@@ -7081,11 +7136,11 @@ mod tests {
             let a = sessions.get_mut("a").unwrap();
             a.apply_compression(ManualCompressionEvent::Running, now);
             a.apply_reminder(retry(5), now, Some(42));
-            let initial = a.tail_alert(now).unwrap();
+            let initial = a.tail_alert(now, true).unwrap();
             assert_eq!(initial.key, "workflow-retry");
             assert!(initial.title.contains("5/10") && initial.title.contains("13"));
         }
-        assert!(sessions["b"].tail_alert(now).is_none());
+        assert!(sessions["b"].tail_alert(now, true).is_none());
         assert!(sessions["b"].compression_hint().is_none());
         let a = sessions.get_mut("a").unwrap();
         let reopened = now + Duration::from_secs(4);
@@ -7098,11 +7153,35 @@ mod tests {
         assert_eq!(a.retry.as_ref().unwrap().attempt, 6);
         assert_eq!(a.retry.as_ref().unwrap().remaining(reopened), 13);
         let deadline = reopened + Duration::from_secs(13);
-        assert!(a.tail_alert(deadline).is_none());
+        assert!(a.tail_alert(deadline, true).is_none());
         assert!(a.expire_retry(deadline));
         assert!(a.compression_hint().is_some());
         a.apply_compression(ManualCompressionEvent::Applied, deadline);
         assert!(a.compression_hint().is_none());
+    }
+
+    #[test]
+    fn retry_cooldown_keeps_countdown_when_disabled_and_clears_when_stopping() {
+        use super::{SessionFeedback, WorkflowReminder};
+        use std::time::{Duration, Instant, SystemTime, UNIX_EPOCH};
+
+        let mut feedback = SessionFeedback::default();
+        let wall = SystemTime::now().duration_since(UNIX_EPOCH).unwrap().as_millis() as u64;
+        let now = Instant::now();
+        let event = WorkflowReminder::from_payload(&json!({
+            "type": "retry_cooldown", "total_attempts": 10, "retry_at_ms": wall + 300_000,
+        })).unwrap();
+        feedback.apply_reminder(event, now, None);
+        let deadline = feedback.retry.as_ref().unwrap().deadline;
+        let mid = deadline - Duration::from_secs(120);
+        let enabled = feedback.tail_alert(mid, true).unwrap();
+        let disabled = feedback.tail_alert(mid, false).unwrap();
+        assert!(enabled.title.contains("02:00") && disabled.title.contains("02:00"));
+        assert_ne!(enabled.title, disabled.title);
+        assert!(feedback.tail_alert(deadline, false).is_none());
+        let stop = WorkflowReminder::from_payload(&json!({"type": "state", "state": "stopping"})).unwrap();
+        feedback.apply_reminder(stop, mid, None);
+        assert!(feedback.tail_alert(mid, true).is_none());
     }
 
     #[test]
@@ -7128,7 +7207,7 @@ mod tests {
             messages: vec![Message { id: 42, role: "assistant".into(), is_error: true, ..Message::default() }],
             ..Page::default()
         });
-        assert_eq!(feedback.tail_alert(now).unwrap().key, "workflow-notification");
+        assert_eq!(feedback.tail_alert(now, true).unwrap().key, "workflow-notification");
         feedback.apply_reminder(WorkflowReminder::EndRetry, now, Some(42));
         assert!(feedback.retry.is_none());
         assert!(feedback.notification.is_some());
@@ -7137,10 +7216,10 @@ mod tests {
             "type":"message", "message_id":"43", "role":"assistant", "is_error":true,
             "error_type":"llm_retry_exhausted", "content":"failed",
         }));
-        assert_eq!(feedback.tail_alert(now).unwrap().key, "msg-43");
+        assert_eq!(feedback.tail_alert(now, true).unwrap().key, "msg-43");
         feedback.apply_reminder(retry(), now, Some(42));
         assert!(feedback.retry.is_none());
-        assert_eq!(feedback.tail_alert(now).unwrap().key, "msg-43");
+        assert_eq!(feedback.tail_alert(now, true).unwrap().key, "msg-43");
         assert!(feedback.compression_alert.is_some());
     }
 

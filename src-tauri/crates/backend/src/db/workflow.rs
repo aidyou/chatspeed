@@ -2675,6 +2675,35 @@ impl MainStore {
         })
     }
 
+    /// Read the authoritative preference only at request retry boundaries.
+    #[cfg(not(feature = "desktop"))]
+    pub fn workflow_unlimited_retry_enabled(&self, id: &str) -> Result<bool, StoreError> {
+        let id = id.to_string();
+        self.db_runtime()?.read_blocking(move |conn| {
+            Ok(conn.query_row(
+                "SELECT json_type(agent_config, '$.unlimited_retry') IS 'true' FROM workflows WHERE id = ?1",
+                params![id],
+                |row| row.get(0),
+            ).optional()?.unwrap_or(false))
+        })
+    }
+
+    /// Changes only the retry preference; the running request reads it at batch boundaries.
+    #[cfg(not(feature = "desktop"))]
+    pub fn set_workflow_unlimited_retry(&self, id: &str, enabled: bool) -> Result<bool, StoreError> {
+        let id = id.to_string();
+        self.db_runtime()?.write_blocking(move |conn| {
+            let changed = conn.execute(
+                "UPDATE workflows
+                 SET agent_config = json_set(COALESCE(agent_config, '{}'), '$.unlimited_retry', json(?1)),
+                     updated_at = CURRENT_TIMESTAMP
+                 WHERE id = ?2",
+                params![if enabled { "true" } else { "false" }, id],
+            )?;
+            Ok(changed != 0)
+        })
+    }
+
     #[cfg(not(feature = "desktop"))]
     pub fn update_workflow_agent_id(&self, id: &str, agent_id: &str) -> Result<(), StoreError> {
         let id = id.to_string();
