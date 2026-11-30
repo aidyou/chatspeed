@@ -224,7 +224,7 @@
       "documentationUrl": "https://www.alibabacloud.com/help/en/model-studio/coding-plan",
       "id": "alibaba-coding-plan",
       "logo": "https://models.dev/logos/alibaba-coding-plan.svg",
-      "modelCount": 7,
+      "modelCount": 6,
       "name": "Alibaba Coding Plan",
       "protocol": "openai",
       "responses": false
@@ -234,7 +234,7 @@
       "documentationUrl": "https://help.aliyun.com/zh/model-studio/coding-plan",
       "id": "alibaba-coding-plan-cn",
       "logo": "https://models.dev/logos/alibaba-coding-plan-cn.svg",
-      "modelCount": 7,
+      "modelCount": 6,
       "name": "Alibaba Coding Plan (China)",
       "protocol": "openai",
       "responses": false
@@ -1100,7 +1100,7 @@
       "documentationUrl": "https://www.hostinger.com/ai-router",
       "id": "hostinger-router",
       "logo": "https://models.dev/logos/hostinger-router.svg",
-      "modelCount": 8,
+      "modelCount": 7,
       "name": "Hostinger Router",
       "protocol": "openai",
       "responses": false
@@ -1141,7 +1141,7 @@
       "documentationUrl": "https://huggingface.co/docs/inference-providers",
       "id": "huggingface",
       "logo": "https://models.dev/logos/huggingface.svg",
-      "modelCount": 105,
+      "modelCount": 106,
       "name": "Hugging Face",
       "protocol": "huggingface",
       "responses": false
@@ -1391,7 +1391,7 @@
       "documentationUrl": "https://kenari.id/docs",
       "id": "kenari",
       "logo": "https://models.dev/logos/kenari.svg",
-      "modelCount": 82,
+      "modelCount": 87,
       "name": "Kenari",
       "protocol": "openai",
       "responses": false
@@ -1401,7 +1401,7 @@
       "documentationUrl": "https://kilo.ai",
       "id": "kilo",
       "logo": "https://models.dev/logos/kilo.svg",
-      "modelCount": 459,
+      "modelCount": 457,
       "name": "Kilo Gateway",
       "protocol": "openai",
       "responses": false
@@ -1531,7 +1531,7 @@
       "documentationUrl": "https://llmgateway.io/docs",
       "id": "llmgateway-providers",
       "logo": "https://models.dev/logos/llmgateway-providers.svg",
-      "modelCount": 519,
+      "modelCount": 518,
       "name": "LLM Gateway",
       "protocol": "openai",
       "responses": false
@@ -1885,7 +1885,7 @@
       "documentationUrl": "https://docs.nano-gpt.com",
       "id": "nano-gpt",
       "logo": "https://models.dev/logos/nano-gpt.svg",
-      "modelCount": 608,
+      "modelCount": 607,
       "name": "NanoGPT",
       "protocol": "openai",
       "responses": false
@@ -2100,7 +2100,7 @@
       "documentationUrl": "https://openrouter.ai/models",
       "id": "openrouter",
       "logo": "https://models.dev/logos/openrouter.svg",
-      "modelCount": 373,
+      "modelCount": 371,
       "name": "OpenRouter",
       "protocol": "openai",
       "responses": false
@@ -3321,9 +3321,9 @@
     }
   ],
   "source": {
-    "catalogSha256": "6a2137401f507ae60d601df7f4311e9f9156144f4f0a68f9e4a5ed27a282363b",
-    "generatedAt": "2026-11-29T11:58:56Z",
+    "catalogSha256": "442a4f4db1e84985e642b6e16b46a72e2ec7f0d9fd3e9c76a85efae74174a08f",
+    "generatedAt": "2026-11-30T13:44:32Z",
     "repository": "https://github.com/anomalyco/models.dev",
-    "revision": "47354362d982f98500cd0e9b548f8b795d46b4fc"
+    "revision": "6e83ba12e6aec884d0cf71ca2382652f75989d3f"
   }
 }
