@@ -15,7 +15,7 @@
       "documentationUrl": "https://abacus.ai/help/api",
       "id": "abacus",
       "logo": "https://models.dev/logos/abacus.svg",
-      "modelCount": 108,
+      "modelCount": 50,
       "name": "Abacus",
       "protocol": "openai",
       "responses": false
@@ -82,7 +82,7 @@
     },
     {
       "api": "https://apihub.agnes-ai.com/v1",
-      "documentationUrl": "https://agnes-ai.com/doc",
+      "documentationUrl": "https://agnes-ai.com/en/docs/overview",
       "id": "agnes",
       "logo": "https://models.dev/logos/agnes.svg",
       "modelCount": 4,
@@ -101,21 +101,11 @@
       "responses": false
     },
     {
-      "api": "https://api.ai21.com/studio/v1",
-      "documentationUrl": "https://docs.ai21.com/docs/jamba-foundation-models",
-      "id": "ai21",
-      "logo": "https://models.dev/logos/ai21.svg",
-      "modelCount": 2,
-      "name": "AI21 Labs",
-      "protocol": "openai",
-      "responses": false
-    },
-    {
       "api": "https://api.aiand.com/v1",
       "documentationUrl": "https://docs.aiand.com/",
       "id": "aiand",
       "logo": "https://models.dev/logos/aiand.svg",
-      "modelCount": 13,
+      "modelCount": 11,
       "name": "ai&",
       "protocol": "openai",
       "responses": false
@@ -134,7 +124,7 @@
       "documentationUrl": "https://docs.aihubmix.com",
       "id": "aihubmix",
       "logo": "https://models.dev/logos/aihubmix.svg",
-      "modelCount": 169,
+      "modelCount": 147,
       "name": "AIHubMix",
       "responses": false
     },
@@ -143,7 +133,7 @@
       "documentationUrl": "https://docs.aimlapi.com",
       "id": "aimlapi",
       "logo": "https://models.dev/logos/aimlapi.svg",
-      "modelCount": 156,
+      "modelCount": 155,
       "name": "AI/ML API",
       "protocol": "openai",
       "responses": false
@@ -204,7 +194,7 @@
       "documentationUrl": "https://www.alibabacloud.com/help/en/model-studio/models",
       "id": "alibaba",
       "logo": "https://models.dev/logos/alibaba.svg",
-      "modelCount": 38,
+      "modelCount": 47,
       "name": "Alibaba",
       "protocol": "openai",
       "responses": false
@@ -214,7 +204,7 @@
       "documentationUrl": "https://www.alibabacloud.com/help/en/model-studio/models",
       "id": "alibaba-cn",
       "logo": "https://models.dev/logos/alibaba-cn.svg",
-      "modelCount": 69,
+      "modelCount": 58,
       "name": "Alibaba (China)",
       "protocol": "openai",
       "responses": false
@@ -285,7 +275,7 @@
       "documentationUrl": "https://ambient.xyz",
       "id": "ambient",
       "logo": "https://models.dev/logos/ambient.svg",
-      "modelCount": 12,
+      "modelCount": 8,
       "name": "Ambient",
       "protocol": "openai",
       "responses": false
@@ -297,6 +287,16 @@
       "logo": "https://models.dev/logos/amd.svg",
       "modelCount": 11,
       "name": "AMD",
+      "protocol": "openai",
+      "responses": false
+    },
+    {
+      "api": "https://api.tokenlab.amd.com/v1",
+      "documentationUrl": "https://notebooks.amd.com/tokenlab",
+      "id": "amd-tokenlab",
+      "logo": "https://models.dev/logos/amd-tokenlab.svg",
+      "modelCount": 7,
+      "name": "AMD Token Lab",
       "protocol": "openai",
       "responses": false
     },
@@ -316,7 +316,7 @@
       "documentationUrl": "https://docs.anthropic.com/en/docs/about-claude/models",
       "id": "anthropic",
       "logo": "https://models.dev/logos/anthropic.svg",
-      "modelCount": 18,
+      "modelCount": 16,
       "name": "Anthropic",
       "protocol": "claude",
       "responses": false
@@ -455,7 +455,7 @@
       "documentationUrl": "https://api.berget.ai",
       "id": "berget",
       "logo": "https://models.dev/logos/berget.svg",
-      "modelCount": 7,
+      "modelCount": 4,
       "name": "Berget.AI",
       "protocol": "openai",
       "responses": false
@@ -563,18 +563,8 @@
       "documentationUrl": "https://llm.chutes.ai/v1/models",
       "id": "chutes",
       "logo": "https://models.dev/logos/chutes.svg",
-      "modelCount": 19,
+      "modelCount": 25,
       "name": "Chutes",
-      "protocol": "openai",
-      "responses": false
-    },
-    {
-      "api": "https://api.clarifai.com/v2/ext/openai/v1",
-      "documentationUrl": "https://docs.clarifai.com/compute/inference/",
-      "id": "clarifai",
-      "logo": "https://models.dev/logos/clarifai.svg",
-      "modelCount": 12,
-      "name": "Clarifai",
       "protocol": "openai",
       "responses": false
     },
@@ -593,7 +583,7 @@
       "documentationUrl": "https://docs.cline.bot/getting-started/clinepass",
       "id": "cline-pass",
       "logo": "https://models.dev/logos/cline-pass.svg",
-      "modelCount": 21,
+      "modelCount": 19,
       "name": "ClinePass",
       "protocol": "openai",
       "responses": false
@@ -610,7 +600,7 @@
     },
     {
       "api": "https://api-sherlock.cloudferro.com/openai/v1/",
-      "documentationUrl": "https://docs.sherlock.cloudferro.com/",
+      "documentationUrl": "https://docs.cloudferro.com/en/latest/sherlock/sherlock.html",
       "id": "cloudferro-sherlock",
       "logo": "https://models.dev/logos/cloudferro-sherlock.svg",
       "modelCount": 5,
@@ -653,7 +643,7 @@
       "documentationUrl": "https://commandcode.ai/docs/provider",
       "id": "commandcode",
       "logo": "https://models.dev/logos/commandcode.svg",
-      "modelCount": 93,
+      "modelCount": 90,
       "name": "CommandCode",
       "protocol": "openai",
       "responses": false
@@ -710,7 +700,7 @@
     },
     {
       "api": "https://api.inference.crusoecloud.com/v1",
-      "documentationUrl": "https://docs.crusoecloud.com/managed-inference/overview",
+      "documentationUrl": "https://docs.crusoe.ai/serverless-inference/overview/index.html",
       "id": "crusoe",
       "logo": "https://models.dev/logos/crusoe.svg",
       "modelCount": 14,
@@ -772,7 +762,7 @@
       "documentationUrl": "https://dinference.com",
       "id": "dinference",
       "logo": "https://models.dev/logos/dinference.svg",
-      "modelCount": 6,
+      "modelCount": 3,
       "name": "DInference",
       "protocol": "openai",
       "responses": false
@@ -819,7 +809,7 @@
     },
     {
       "api": "https://echo.tracerml.ai/v1",
-      "documentationUrl": "https://echo.tracerml.ai/docs/api",
+      "documentationUrl": "https://app.tracerml.ai/docs",
       "id": "echo",
       "logo": "https://models.dev/logos/echo.svg",
       "modelCount": 1,
@@ -842,7 +832,7 @@
       "documentationUrl": "https://docs.empiriolabs.ai",
       "id": "empiriolabs",
       "logo": "https://models.dev/logos/empiriolabs.svg",
-      "modelCount": 62,
+      "modelCount": 65,
       "name": "EmpirioLabs AI",
       "protocol": "openai",
       "responses": false
@@ -869,7 +859,7 @@
     },
     {
       "api": "https://models.think.evroc.com/v1",
-      "documentationUrl": "https://docs.evroc.com/products/think/overview.html",
+      "documentationUrl": "https://docs.evroc.com/products/think/think.html",
       "id": "evroc",
       "logo": "https://models.dev/logos/evroc.svg",
       "modelCount": 16,
@@ -892,7 +882,7 @@
       "documentationUrl": "https://fastrouter.ai/models",
       "id": "fastrouter",
       "logo": "https://models.dev/logos/fastrouter.svg",
-      "modelCount": 55,
+      "modelCount": 51,
       "name": "FastRouter",
       "protocol": "openai",
       "responses": false
@@ -933,7 +923,7 @@
       "documentationUrl": "https://freemodel.dev",
       "id": "freemodel",
       "logo": "https://models.dev/logos/freemodel.svg",
-      "modelCount": 10,
+      "modelCount": 5,
       "name": "FreeModel",
       "protocol": "claude",
       "responses": false
@@ -963,7 +953,7 @@
       "documentationUrl": "https://docs.frogbot.ai",
       "id": "frogbot",
       "logo": "https://models.dev/logos/frogbot.svg",
-      "modelCount": 51,
+      "modelCount": 46,
       "name": "FrogBot",
       "protocol": "openai",
       "responses": false
@@ -993,7 +983,7 @@
       "documentationUrl": "https://docs.gitlab.com/user/duo_agent_platform/",
       "id": "gitlab",
       "logo": "https://models.dev/logos/gitlab.svg",
-      "modelCount": 31,
+      "modelCount": 28,
       "name": "GitLab Duo",
       "responses": false
     },
@@ -1022,7 +1012,7 @@
       "documentationUrl": "https://cloud.google.com/vertex-ai/generative-ai/docs/models",
       "id": "google-vertex",
       "logo": "https://models.dev/logos/google-vertex.svg",
-      "modelCount": 58,
+      "modelCount": 52,
       "name": "Vertex",
       "responses": false
     },
@@ -1030,7 +1020,7 @@
       "documentationUrl": "https://cloud.google.com/vertex-ai/generative-ai/docs/partner-models/claude",
       "id": "google-vertex-anthropic",
       "logo": "https://models.dev/logos/google-vertex-anthropic.svg",
-      "modelCount": 18,
+      "modelCount": 17,
       "name": "Vertex (Anthropic)",
       "responses": false
     },
@@ -1060,7 +1050,7 @@
       "documentationUrl": "https://console.groq.com/docs/models",
       "id": "groq",
       "logo": "https://models.dev/logos/groq.svg",
-      "modelCount": 14,
+      "modelCount": 13,
       "name": "Groq",
       "protocol": "openai",
       "responses": false
@@ -1070,7 +1060,7 @@
       "documentationUrl": "https://helicone.ai/models",
       "id": "helicone",
       "logo": "https://models.dev/logos/helicone.svg",
-      "modelCount": 90,
+      "modelCount": 89,
       "name": "Helicone",
       "protocol": "openai",
       "responses": false
@@ -1110,7 +1100,7 @@
       "documentationUrl": "https://www.hpc-ai.com/doc/docs/quickstart/",
       "id": "hpc-ai",
       "logo": "https://models.dev/logos/hpc-ai.svg",
-      "modelCount": 9,
+      "modelCount": 6,
       "name": "HPC-AI",
       "protocol": "openai",
       "responses": false
@@ -1127,7 +1117,7 @@
     },
     {
       "api": "https://api.hubris.pw/v1",
-      "documentationUrl": "https://hubris.pw/models",
+      "documentationUrl": "https://hubris.pro/models",
       "id": "hubris",
       "logo": "https://models.dev/logos/hubris.svg",
       "modelCount": 16,
@@ -1141,7 +1131,7 @@
       "documentationUrl": "https://huggingface.co/docs/inference-providers",
       "id": "huggingface",
       "logo": "https://models.dev/logos/huggingface.svg",
-      "modelCount": 106,
+      "modelCount": 104,
       "name": "Hugging Face",
       "protocol": "huggingface",
       "responses": false
@@ -1171,7 +1161,7 @@
       "documentationUrl": "https://impossibl.com/docs/models",
       "id": "impossibl",
       "logo": "https://models.dev/logos/impossibl.svg",
-      "modelCount": 76,
+      "modelCount": 67,
       "name": "Impossibl",
       "protocol": "openai",
       "responses": false
@@ -1201,7 +1191,7 @@
       "documentationUrl": "https://platform.inco.ai/docs",
       "id": "inco",
       "logo": "https://models.dev/logos/inco.svg",
-      "modelCount": 7,
+      "modelCount": 3,
       "name": "Inco",
       "protocol": "openai",
       "responses": false
@@ -1221,17 +1211,17 @@
       "documentationUrl": "https://inferall.ai/docs",
       "id": "inferall",
       "logo": "https://models.dev/logos/inferall.svg",
-      "modelCount": 6,
+      "modelCount": 4,
       "name": "InferAll",
       "protocol": "openai",
       "responses": false
     },
     {
-      "api": "https://inference.net/v1",
-      "documentationUrl": "https://inference.net/models",
+      "api": "https://api.inference.net/v1",
+      "documentationUrl": "https://inference.net/models/",
       "id": "inference",
       "logo": "https://models.dev/logos/inference.svg",
-      "modelCount": 9,
+      "modelCount": 3,
       "name": "Inference",
       "protocol": "openai",
       "responses": false
@@ -1278,7 +1268,7 @@
     },
     {
       "api": "https://model.inferx.net/endpoints/v1",
-      "documentationUrl": "https://model.inferx.net/endpoints",
+      "documentationUrl": "https://model.inferx.net/catalog/endpoints",
       "id": "inferx",
       "logo": "https://models.dev/logos/inferx.svg",
       "modelCount": 12,
@@ -1301,7 +1291,7 @@
       "documentationUrl": "https://io.net/docs/guides/intelligence/io-intelligence",
       "id": "io-net",
       "logo": "https://models.dev/logos/io-net.svg",
-      "modelCount": 17,
+      "modelCount": 11,
       "name": "IO.NET",
       "protocol": "openai",
       "responses": false
@@ -1321,18 +1311,8 @@
       "documentationUrl": "https://iteracompute.com/docs.html",
       "id": "iteracompute",
       "logo": "https://models.dev/logos/iteracompute.svg",
-      "modelCount": 27,
+      "modelCount": 22,
       "name": "IteraCompute",
-      "protocol": "openai",
-      "responses": false
-    },
-    {
-      "api": "https://jadai.freesrv.com/v1",
-      "documentationUrl": "https://jadai.freesrv.com/docs",
-      "id": "jad-ai",
-      "logo": "https://models.dev/logos/jad-ai.svg",
-      "modelCount": 3,
-      "name": "Jad AI",
       "protocol": "openai",
       "responses": false
     },
@@ -1351,7 +1331,7 @@
       "documentationUrl": "https://docs.jiekou.ai/docs/support/quickstart?utm_source=github_models.dev",
       "id": "jiekou",
       "logo": "https://models.dev/logos/jiekou.svg",
-      "modelCount": 61,
+      "modelCount": 38,
       "name": "Jiekou.AI",
       "protocol": "openai",
       "responses": false
@@ -1391,7 +1371,7 @@
       "documentationUrl": "https://kenari.id/docs",
       "id": "kenari",
       "logo": "https://models.dev/logos/kenari.svg",
-      "modelCount": 87,
+      "modelCount": 85,
       "name": "Kenari",
       "protocol": "openai",
       "responses": false
@@ -1418,7 +1398,7 @@
     },
     {
       "api": "https://api.kimi.ai/coding/v1",
-      "documentationUrl": "https://www.kimi.ai/code/docs/en/kimi-code/models.html",
+      "documentationUrl": "https://www.kimi.com/code/docs/en/kimi-code/models.html",
       "id": "kimi-code-plan-global",
       "logo": "https://models.dev/logos/kimi-code-plan-global.svg",
       "modelCount": 6,
@@ -1498,7 +1478,7 @@
     },
     {
       "api": "https://router.inference.ai.exchange/v1",
-      "documentationUrl": "https://inference.ai.exchange/docs",
+      "documentationUrl": "https://liquidinference.ai/docs",
       "id": "liquid",
       "logo": "https://models.dev/logos/liquid.svg",
       "modelCount": 8,
@@ -1531,18 +1511,8 @@
       "documentationUrl": "https://llmgateway.io/docs",
       "id": "llmgateway-providers",
       "logo": "https://models.dev/logos/llmgateway-providers.svg",
-      "modelCount": 518,
+      "modelCount": 514,
       "name": "LLM Gateway",
-      "protocol": "openai",
-      "responses": false
-    },
-    {
-      "api": "https://api.llmtech.eu/v1",
-      "documentationUrl": "https://llmtech.eu/models/qwen3.8-27b",
-      "id": "llmtech",
-      "logo": "https://models.dev/logos/llmtech.svg",
-      "modelCount": 1,
-      "name": "LLM Tech",
       "protocol": "openai",
       "responses": false
     },
@@ -1551,7 +1521,7 @@
       "documentationUrl": "https://llmtr.com/docs",
       "id": "llmtr",
       "logo": "https://models.dev/logos/llmtr.svg",
-      "modelCount": 32,
+      "modelCount": 23,
       "name": "LLMTR",
       "protocol": "openai",
       "responses": false
@@ -1641,7 +1611,7 @@
       "documentationUrl": "https://docs.meganova.ai",
       "id": "meganova",
       "logo": "https://models.dev/logos/meganova.svg",
-      "modelCount": 19,
+      "modelCount": 18,
       "name": "Meganova",
       "protocol": "openai",
       "responses": false
@@ -1671,7 +1641,7 @@
       "documentationUrl": "https://docs.merge.dev/merge-gateway",
       "id": "merge-gateway",
       "logo": "https://models.dev/logos/merge-gateway.svg",
-      "modelCount": 211,
+      "modelCount": 213,
       "name": "Merge Gateway",
       "responses": false
     },
@@ -1699,7 +1669,7 @@
     },
     {
       "api": "https://api.minimax.cn/anthropic/v1",
-      "documentationUrl": "https://platform.minimaxi.com/docs/guides/quickstart",
+      "documentationUrl": "https://platform.minimax.cn/docs/guides/quickstart-preparation",
       "id": "minimax-cn",
       "logo": "https://models.dev/logos/minimax-cn.svg",
       "modelCount": 8,
@@ -1733,7 +1703,7 @@
       "documentationUrl": "https://docs.mistral.ai/getting-started/models/",
       "id": "mistral",
       "logo": "https://models.dev/logos/mistral.svg",
-      "modelCount": 26,
+      "modelCount": 24,
       "name": "Mistral",
       "protocol": "openai",
       "responses": false
@@ -1753,7 +1723,7 @@
       "documentationUrl": "https://moark.com/docs/openapi/v1#tag/%E6%96%87%E6%9C%AC%E7%94%9F%E6%88%90",
       "id": "moark",
       "logo": "https://models.dev/logos/moark.svg",
-      "modelCount": 10,
+      "modelCount": 8,
       "name": "Moark",
       "protocol": "openai",
       "responses": false
@@ -1773,7 +1743,7 @@
       "documentationUrl": "https://modeloracle.com/setup/",
       "id": "model-oracle-ai",
       "logo": "https://models.dev/logos/model-oracle-ai.svg",
-      "modelCount": 15,
+      "modelCount": 14,
       "name": "Model Oracle AI",
       "protocol": "openai",
       "responses": false
@@ -1814,7 +1784,7 @@
       "documentationUrl": "https://moneo.one/api.html",
       "id": "moneo",
       "logo": "https://models.dev/logos/moneo.svg",
-      "modelCount": 12,
+      "modelCount": 9,
       "name": "Moneo",
       "protocol": "openai",
       "responses": false
@@ -1822,7 +1792,7 @@
     {
       "api": "https://api.moonshot.ai/v1",
       "description": "Moonshot AI's Kimi line is tuned for long-context agents, multimodal coding, and high-throughput developer workflows.",
-      "documentationUrl": "https://platform.moonshot.ai/docs/api/chat",
+      "documentationUrl": "https://platform.kimi.ai/docs/api/chat",
       "id": "moonshotai",
       "logo": "https://models.dev/logos/moonshotai.svg",
       "modelCount": 6,
@@ -1832,7 +1802,7 @@
     },
     {
       "api": "https://api.moonshot.cn/v1",
-      "documentationUrl": "https://platform.moonshot.cn/docs/api/chat",
+      "documentationUrl": "https://platform.kimi.com/docs/api/chat",
       "id": "moonshotai-cn",
       "logo": "https://models.dev/logos/moonshotai-cn.svg",
       "modelCount": 6,
@@ -1842,7 +1812,7 @@
     },
     {
       "api": "https://api.morphllm.com/v1",
-      "documentationUrl": "https://docs.morphllm.com/api-reference/introduction",
+      "documentationUrl": "https://docs.morphllm.com/introduction",
       "id": "morph",
       "logo": "https://models.dev/logos/morph.svg",
       "modelCount": 12,
@@ -1885,7 +1855,7 @@
       "documentationUrl": "https://docs.nano-gpt.com",
       "id": "nano-gpt",
       "logo": "https://models.dev/logos/nano-gpt.svg",
-      "modelCount": 607,
+      "modelCount": 606,
       "name": "NanoGPT",
       "protocol": "openai",
       "responses": false
@@ -1905,7 +1875,7 @@
       "documentationUrl": "https://docs.tokenfactory.nebius.com/",
       "id": "nebius",
       "logo": "https://models.dev/logos/nebius.svg",
-      "modelCount": 25,
+      "modelCount": 24,
       "name": "Nebius Token Factory",
       "protocol": "openai",
       "responses": false
@@ -1975,7 +1945,7 @@
       "documentationUrl": "https://novita.ai/docs/guides/introduction",
       "id": "novita-ai",
       "logo": "https://models.dev/logos/novita-ai.svg",
-      "modelCount": 97,
+      "modelCount": 73,
       "name": "Novita AI",
       "protocol": "openai",
       "responses": false
@@ -1986,7 +1956,7 @@
       "documentationUrl": "https://docs.api.nvidia.com/nim/",
       "id": "nvidia",
       "logo": "https://models.dev/logos/nvidia.svg",
-      "modelCount": 43,
+      "modelCount": 30,
       "name": "Nvidia",
       "protocol": "openai",
       "responses": false
@@ -2026,7 +1996,7 @@
       "documentationUrl": "https://ofox.ai/docs",
       "id": "ofox",
       "logo": "https://models.dev/logos/ofox.svg",
-      "modelCount": 157,
+      "modelCount": 101,
       "name": "Ofox",
       "protocol": "openai",
       "responses": false
@@ -2069,7 +2039,7 @@
       "documentationUrl": "https://opencode.ai/v2/docs/console/models/",
       "id": "opencode",
       "logo": "https://models.dev/logos/opencode.svg",
-      "modelCount": 147,
+      "modelCount": 146,
       "name": "OpenCode",
       "protocol": "openai",
       "responses": false
@@ -2079,7 +2049,7 @@
       "documentationUrl": "https://opencode.ai/v2/docs/console/go/",
       "id": "opencode-go",
       "logo": "https://models.dev/logos/opencode-go.svg",
-      "modelCount": 44,
+      "modelCount": 45,
       "name": "OpenCode Go",
       "protocol": "openai",
       "responses": false
@@ -2100,7 +2070,7 @@
       "documentationUrl": "https://openrouter.ai/models",
       "id": "openrouter",
       "logo": "https://models.dev/logos/openrouter.svg",
-      "modelCount": 371,
+      "modelCount": 369,
       "name": "OpenRouter",
       "protocol": "openai",
       "responses": false
@@ -2110,7 +2080,7 @@
       "documentationUrl": "https://opper.ai/models",
       "id": "opper",
       "logo": "https://models.dev/logos/opper.svg",
-      "modelCount": 56,
+      "modelCount": 54,
       "name": "Opper",
       "protocol": "openai",
       "responses": false
@@ -2120,7 +2090,7 @@
       "documentationUrl": "https://docs.orcarouter.ai",
       "id": "orcarouter",
       "logo": "https://models.dev/logos/orcarouter.svg",
-      "modelCount": 117,
+      "modelCount": 136,
       "name": "OrcaRouter",
       "protocol": "openai",
       "responses": false
@@ -2160,7 +2130,7 @@
       "documentationUrl": "https://docs.paretoinference.com/",
       "id": "pareto",
       "logo": "https://models.dev/logos/pareto.svg",
-      "modelCount": 3,
+      "modelCount": 2,
       "name": "Pareto Inference",
       "protocol": "openai",
       "responses": false
@@ -2191,7 +2161,7 @@
       "documentationUrl": "https://docs.perplexity.ai/docs/agent-api/models",
       "id": "perplexity-agent",
       "logo": "https://models.dev/logos/perplexity-agent.svg",
-      "modelCount": 45,
+      "modelCount": 36,
       "name": "Perplexity Agent",
       "protocol": "openai",
       "responses": false
@@ -2218,10 +2188,10 @@
     },
     {
       "api": "https://api.fastino.ai/v1",
-      "documentationUrl": "https://agent.pioneer.ai/llms.txt",
+      "documentationUrl": "https://agent.fastino.ai/llms.txt",
       "id": "pioneer",
       "logo": "https://models.dev/logos/pioneer.svg",
-      "modelCount": 25,
+      "modelCount": 12,
       "name": "Pioneer",
       "protocol": "openai",
       "responses": false
@@ -2272,17 +2242,17 @@
       "documentationUrl": "https://docs.primeintellect.ai/inference/overview",
       "id": "prime",
       "logo": "https://models.dev/logos/prime.svg",
-      "modelCount": 74,
+      "modelCount": 75,
       "name": "Prime Inference",
       "protocol": "openai",
       "responses": false
     },
     {
       "api": "http://localhost:8080/v1",
-      "documentationUrl": "https://docs.privatemode.ai/api/overview",
+      "documentationUrl": "https://docs.privatemode.ai/models/overview/",
       "id": "privatemode-ai",
       "logo": "https://models.dev/logos/privatemode-ai.svg",
-      "modelCount": 11,
+      "modelCount": 9,
       "name": "Privatemode AI",
       "protocol": "openai",
       "responses": false
@@ -2302,7 +2272,7 @@
       "documentationUrl": "https://www.qhaigc.net/docs",
       "id": "qihang-ai",
       "logo": "https://models.dev/logos/qihang-ai.svg",
-      "modelCount": 9,
+      "modelCount": 5,
       "name": "QiHang",
       "protocol": "openai",
       "responses": false
@@ -2312,7 +2282,7 @@
       "documentationUrl": "https://developer.qiniu.com/aitokenapi",
       "id": "qiniu-ai",
       "logo": "https://models.dev/logos/qiniu-ai.svg",
-      "modelCount": 87,
+      "modelCount": 45,
       "name": "Qiniu",
       "protocol": "openai",
       "responses": false
@@ -2321,7 +2291,7 @@
       "documentationUrl": "https://www.npmjs.com/package/@qvac/ai-sdk-provider",
       "id": "qvac",
       "logo": "https://models.dev/logos/qvac.svg",
-      "modelCount": 9,
+      "modelCount": 8,
       "name": "QVAC",
       "responses": false
     },
@@ -2351,7 +2321,7 @@
       "documentationUrl": "https://docs.refuseless.com/models",
       "id": "refuseless",
       "logo": "https://models.dev/logos/refuseless.svg",
-      "modelCount": 6,
+      "modelCount": 5,
       "name": "Refuseless",
       "protocol": "openai",
       "responses": false
@@ -2361,7 +2331,7 @@
       "documentationUrl": "https://docs.regolo.ai/",
       "id": "regolo-ai",
       "logo": "https://models.dev/logos/regolo-ai.svg",
-      "modelCount": 18,
+      "modelCount": 15,
       "name": "Regolo AI",
       "protocol": "openai",
       "responses": false
@@ -2371,17 +2341,17 @@
       "documentationUrl": "https://requesty.ai/solution/llm-routing/models",
       "id": "requesty",
       "logo": "https://models.dev/logos/requesty.svg",
-      "modelCount": 210,
+      "modelCount": 208,
       "name": "Requesty",
       "protocol": "openai",
       "responses": false
     },
     {
       "api": "https://api.routing.run/v1",
-      "documentationUrl": "https://docs.routing.run/api-reference/models",
+      "documentationUrl": "https://app.routing.run/docs",
       "id": "routing-run",
       "logo": "https://models.dev/logos/routing-run.svg",
-      "modelCount": 15,
+      "modelCount": 3,
       "name": "routing.run",
       "protocol": "openai",
       "responses": false
@@ -2408,7 +2378,7 @@
     },
     {
       "api": "https://api.runinfra.ai/v1",
-      "documentationUrl": "https://runinfra.ai/docs",
+      "documentationUrl": "https://www.rightnowai.co/docs/open-models",
       "id": "runinfra",
       "logo": "https://models.dev/logos/runinfra.svg",
       "modelCount": 9,
@@ -2469,7 +2439,7 @@
       "documentationUrl": "https://help.sap.com/docs/sap-ai-core",
       "id": "sap-ai-core",
       "logo": "https://models.dev/logos/sap-ai-core.svg",
-      "modelCount": 56,
+      "modelCount": 44,
       "name": "SAP AI Core",
       "responses": false
     },
@@ -2509,7 +2479,7 @@
       "documentationUrl": "https://platform.scx.ai/docs",
       "id": "scx-ai",
       "logo": "https://models.dev/logos/scx-ai.svg",
-      "modelCount": 14,
+      "modelCount": 12,
       "name": "SCX.ai",
       "protocol": "openai",
       "responses": false
@@ -2540,7 +2510,7 @@
       "documentationUrl": "https://cloud.siliconflow.com/models",
       "id": "siliconflow-cn",
       "logo": "https://models.dev/logos/siliconflow-cn.svg",
-      "modelCount": 46,
+      "modelCount": 37,
       "name": "SiliconFlow (China)",
       "protocol": "openai",
       "responses": false
@@ -2560,7 +2530,7 @@
       "documentationUrl": "https://router.sokkan.ch/docs",
       "id": "sokkan",
       "logo": "https://models.dev/logos/sokkan.svg",
-      "modelCount": 5,
+      "modelCount": 4,
       "name": "SOKKAN Router",
       "protocol": "openai",
       "responses": false
@@ -2580,7 +2550,7 @@
       "documentationUrl": "https://docs.stackit.cloud/products/data-and-ai/ai-model-serving/basics/available-shared-models",
       "id": "stackit",
       "logo": "https://models.dev/logos/stackit.svg",
-      "modelCount": 8,
+      "modelCount": 7,
       "name": "STACKIT",
       "protocol": "openai",
       "responses": false
@@ -2590,7 +2560,7 @@
       "documentationUrl": "https://docs.standardcompute.com/models",
       "id": "standardcompute",
       "logo": "https://models.dev/logos/standardcompute.svg",
-      "modelCount": 40,
+      "modelCount": 36,
       "name": "Standard Compute",
       "protocol": "openai",
       "responses": false
@@ -2611,7 +2581,7 @@
       "documentationUrl": "https://platform.stepfun.com/docs/zh/overview/concept",
       "id": "stepfun",
       "logo": "https://models.dev/logos/stepfun.svg",
-      "modelCount": 9,
+      "modelCount": 10,
       "name": "StepFun (China)",
       "protocol": "openai",
       "responses": false
@@ -2621,7 +2591,7 @@
       "documentationUrl": "https://platform.stepfun.ai/docs/en/overview/concept",
       "id": "stepfun-ai",
       "logo": "https://models.dev/logos/stepfun-ai.svg",
-      "modelCount": 8,
+      "modelCount": 9,
       "name": "StepFun (Global)",
       "protocol": "openai",
       "responses": false
@@ -2631,7 +2601,7 @@
       "documentationUrl": "https://platform.stepfun.ai/docs/en/step-plan/integrations/reasoning-api",
       "id": "stepfun-ai-step-plan",
       "logo": "https://models.dev/logos/stepfun-ai-step-plan.svg",
-      "modelCount": 4,
+      "modelCount": 5,
       "name": "StepFun Step Plan (Global)",
       "protocol": "openai",
       "responses": false
@@ -2641,7 +2611,7 @@
       "documentationUrl": "https://platform.stepfun.com/docs/zh/step-plan/integrations/reasoning-api",
       "id": "stepfun-step-plan",
       "logo": "https://models.dev/logos/stepfun-step-plan.svg",
-      "modelCount": 6,
+      "modelCount": 7,
       "name": "StepFun Step Plan (China)",
       "protocol": "openai",
       "responses": false
@@ -2691,7 +2661,7 @@
       "documentationUrl": "https://synthetic.new/pricing",
       "id": "synthetic",
       "logo": "https://models.dev/logos/synthetic.svg",
-      "modelCount": 8,
+      "modelCount": 7,
       "name": "Synthetic",
       "protocol": "openai",
       "responses": false
@@ -2855,7 +2825,7 @@
       "documentationUrl": "https://docs.together.ai/docs/serverless-models",
       "id": "togetherai",
       "logo": "https://models.dev/logos/togetherai.svg",
-      "modelCount": 27,
+      "modelCount": 26,
       "name": "Together AI",
       "protocol": "openai",
       "responses": false
@@ -2975,7 +2945,7 @@
       "documentationUrl": "https://unorouter.com/models",
       "id": "unorouter",
       "logo": "https://models.dev/logos/unorouter.svg",
-      "modelCount": 23,
+      "modelCount": 14,
       "name": "UnoRouter",
       "protocol": "openai",
       "responses": false
@@ -2985,7 +2955,7 @@
       "documentationUrl": "https://unrestricted.sh/reference",
       "id": "unrestricted",
       "logo": "https://models.dev/logos/unrestricted.svg",
-      "modelCount": 4,
+      "modelCount": 3,
       "name": "Unrestricted",
       "protocol": "openai",
       "responses": false
@@ -3005,7 +2975,7 @@
       "documentationUrl": "https://developers.upstage.ai/docs/apis/chat",
       "id": "upstage",
       "logo": "https://models.dev/logos/upstage.svg",
-      "modelCount": 5,
+      "modelCount": 2,
       "name": "Upstage",
       "protocol": "openai",
       "responses": false
@@ -3024,7 +2994,7 @@
       "documentationUrl": "https://docs.venice.ai",
       "id": "venice",
       "logo": "https://models.dev/logos/venice.svg",
-      "modelCount": 135,
+      "modelCount": 131,
       "name": "Venice AI",
       "responses": false
     },
@@ -3032,7 +3002,7 @@
       "documentationUrl": "https://github.com/vercel/ai/tree/5eb85cc45a259553501f535b8ac79a77d0e79223/packages/gateway",
       "id": "vercel",
       "logo": "https://models.dev/logos/vercel.svg",
-      "modelCount": 418,
+      "modelCount": 419,
       "name": "Vercel AI Gateway",
       "responses": false
     },
@@ -3041,7 +3011,7 @@
       "documentationUrl": "https://docs.verda.com/inference/quickstart/",
       "id": "verda",
       "logo": "https://models.dev/logos/verda.svg",
-      "modelCount": 1,
+      "modelCount": 2,
       "name": "Verda",
       "protocol": "openai",
       "responses": false
@@ -3062,7 +3032,7 @@
       "documentationUrl": "https://docs.vivgrid.com/models",
       "id": "vivgrid",
       "logo": "https://models.dev/logos/vivgrid.svg",
-      "modelCount": 46,
+      "modelCount": 33,
       "name": "Vivgrid",
       "protocol": "openai",
       "responses": false
@@ -3093,7 +3063,7 @@
       "documentationUrl": "https://api.vultrinference.com/",
       "id": "vultr",
       "logo": "https://models.dev/logos/vultr.svg",
-      "modelCount": 15,
+      "modelCount": 9,
       "name": "Vultr",
       "protocol": "openai",
       "responses": false
@@ -3130,7 +3100,7 @@
     },
     {
       "api": "https://api.inference.wandb.ai/v1",
-      "documentationUrl": "https://docs.wandb.ai/inference",
+      "documentationUrl": "https://docs.coreweave.com/products/inference/serverless",
       "id": "wandb",
       "logo": "https://models.dev/logos/wandb.svg",
       "modelCount": 24,
@@ -3273,7 +3243,7 @@
       "documentationUrl": "https://docs.zenmux.ai",
       "id": "zenmux",
       "logo": "https://models.dev/logos/zenmux.svg",
-      "modelCount": 110,
+      "modelCount": 99,
       "name": "ZenMux",
       "protocol": "openai",
       "responses": false
@@ -3304,7 +3274,7 @@
       "documentationUrl": "https://docs.bigmodel.cn/cn/coding-plan/overview",
       "id": "zhipuai-coding-plan",
       "logo": "https://models.dev/logos/zhipuai-coding-plan.svg",
-      "modelCount": 5,
+      "modelCount": 3,
       "name": "Zhipu AI Coding Plan",
       "protocol": "openai",
       "responses": false
@@ -3321,9 +3291,9 @@
     }
   ],
   "source": {
-    "catalogSha256": "442a4f4db1e84985e642b6e16b46a72e2ec7f0d9fd3e9c76a85efae74174a08f",
-    "generatedAt": "2026-11-30T13:44:32Z",
+    "catalogSha256": "1a17496349057aaa370e36cdfe492177bf766a945303153ce8fc378e5c5ab8be",
+    "generatedAt": "2026-12-01T21:09:41Z",
     "repository": "https://github.com/anomalyco/models.dev",
-    "revision": "6e83ba12e6aec884d0cf71ca2382652f75989d3f"
+    "revision": "52e702c3979cf3bdf8ca3588ab5daa61a6862f99"
   }
 }
