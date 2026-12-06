@@ -194,7 +194,7 @@
       "documentationUrl": "https://www.alibabacloud.com/help/en/model-studio/models",
       "id": "alibaba",
       "logo": "https://models.dev/logos/alibaba.svg",
-      "modelCount": 48,
+      "modelCount": 49,
       "name": "Alibaba",
       "protocol": "openai",
       "responses": false
@@ -204,7 +204,7 @@
       "documentationUrl": "https://www.alibabacloud.com/help/en/model-studio/models",
       "id": "alibaba-cn",
       "logo": "https://models.dev/logos/alibaba-cn.svg",
-      "modelCount": 60,
+      "modelCount": 66,
       "name": "Alibaba (China)",
       "protocol": "openai",
       "responses": false
@@ -234,7 +234,7 @@
       "documentationUrl": "https://www.alibabacloud.com/help/en/model-studio/token-plan-overview",
       "id": "alibaba-token-plan",
       "logo": "https://models.dev/logos/alibaba-token-plan.svg",
-      "modelCount": 27,
+      "modelCount": 28,
       "name": "Alibaba Token Plan",
       "protocol": "openai",
       "responses": false
@@ -244,7 +244,7 @@
       "documentationUrl": "https://www.alibabacloud.com/help/zh/model-studio/token-plan-overview",
       "id": "alibaba-token-plan-cn",
       "logo": "https://models.dev/logos/alibaba-token-plan-cn.svg",
-      "modelCount": 27,
+      "modelCount": 28,
       "name": "Alibaba Token Plan (China)",
       "protocol": "openai",
       "responses": false
@@ -563,7 +563,7 @@
       "documentationUrl": "https://llm.chutes.ai/v1/models",
       "id": "chutes",
       "logo": "https://models.dev/logos/chutes.svg",
-      "modelCount": 27,
+      "modelCount": 29,
       "name": "Chutes",
       "protocol": "openai",
       "responses": false
@@ -683,7 +683,7 @@
       "documentationUrl": "https://api.cortecs.ai/v1/models",
       "id": "cortecs",
       "logo": "https://models.dev/logos/cortecs.svg",
-      "modelCount": 113,
+      "modelCount": 114,
       "name": "Cortecs",
       "protocol": "openai",
       "responses": false
@@ -1381,7 +1381,7 @@
       "documentationUrl": "https://kilo.ai",
       "id": "kilo",
       "logo": "https://models.dev/logos/kilo.svg",
-      "modelCount": 463,
+      "modelCount": 455,
       "name": "Kilo Gateway",
       "protocol": "openai",
       "responses": false
@@ -1511,7 +1511,7 @@
       "documentationUrl": "https://llmgateway.io/docs",
       "id": "llmgateway",
       "logo": "https://models.dev/logos/llmgateway.svg",
-      "modelCount": 217,
+      "modelCount": 221,
       "name": "DevPass (LLM Gateway)",
       "protocol": "openai",
       "responses": false
@@ -1521,7 +1521,7 @@
       "documentationUrl": "https://llmgateway.io/docs",
       "id": "llmgateway-providers",
       "logo": "https://models.dev/logos/llmgateway-providers.svg",
-      "modelCount": 515,
+      "modelCount": 521,
       "name": "LLM Gateway",
       "protocol": "openai",
       "responses": false
@@ -1875,7 +1875,7 @@
       "documentationUrl": "https://docs.near.ai/",
       "id": "nearai",
       "logo": "https://models.dev/logos/nearai.svg",
-      "modelCount": 56,
+      "modelCount": 59,
       "name": "NEAR AI Cloud",
       "protocol": "openai",
       "responses": false
@@ -2059,7 +2059,7 @@
       "documentationUrl": "https://opencode.ai/v2/docs/console/go/",
       "id": "opencode-go",
       "logo": "https://models.dev/logos/opencode-go.svg",
-      "modelCount": 47,
+      "modelCount": 48,
       "name": "OpenCode Go",
       "protocol": "openai",
       "responses": false
@@ -2080,7 +2080,7 @@
       "documentationUrl": "https://openrouter.ai/models",
       "id": "openrouter",
       "logo": "https://models.dev/logos/openrouter.svg",
-      "modelCount": 370,
+      "modelCount": 362,
       "name": "OpenRouter",
       "protocol": "openai",
       "responses": false
@@ -3321,9 +3321,9 @@
     }
   ],
   "source": {
-    "catalogSha256": "a4e42ef6cabf922852620cee201892f4838f53e87b6bdd6a7e9b1562f15c0b71",
-    "generatedAt": "2026-12-05T12:00:02Z",
+    "catalogSha256": "5e0e2e27c4b784b9d64392427d5e02201454016632925281f07f1855de7ea8ca",
+    "generatedAt": "2026-12-06T11:57:56Z",
     "repository": "https://github.com/anomalyco/models.dev",
-    "revision": "96e6812f5219280f1f2b70b982a2af4bfda631c7"
+    "revision": "a65123cb5d2ee03b7df5a6a78d40a689fb3fa293"
   }
 }
