@@ -563,7 +563,7 @@
       "documentationUrl": "https://llm.chutes.ai/v1/models",
       "id": "chutes",
       "logo": "https://models.dev/logos/chutes.svg",
-      "modelCount": 29,
+      "modelCount": 28,
       "name": "Chutes",
       "protocol": "openai",
       "responses": false
@@ -693,7 +693,7 @@
       "documentationUrl": "https://www.crossmodel.ai/docs",
       "id": "crossmodel",
       "logo": "https://models.dev/logos/crossmodel.svg",
-      "modelCount": 76,
+      "modelCount": 78,
       "name": "CrossModel",
       "protocol": "openai",
       "responses": false
@@ -1131,7 +1131,7 @@
       "documentationUrl": "https://huggingface.co/docs/inference-providers",
       "id": "huggingface",
       "logo": "https://models.dev/logos/huggingface.svg",
-      "modelCount": 106,
+      "modelCount": 108,
       "name": "Hugging Face",
       "protocol": "huggingface",
       "responses": false
@@ -1521,7 +1521,7 @@
       "documentationUrl": "https://llmgateway.io/docs",
       "id": "llmgateway-providers",
       "logo": "https://models.dev/logos/llmgateway-providers.svg",
-      "modelCount": 521,
+      "modelCount": 522,
       "name": "LLM Gateway",
       "protocol": "openai",
       "responses": false
@@ -1865,7 +1865,7 @@
       "documentationUrl": "https://docs.nano-gpt.com",
       "id": "nano-gpt",
       "logo": "https://models.dev/logos/nano-gpt.svg",
-      "modelCount": 618,
+      "modelCount": 624,
       "name": "NanoGPT",
       "protocol": "openai",
       "responses": false
@@ -2049,7 +2049,7 @@
       "documentationUrl": "https://opencode.ai/v2/docs/console/models/",
       "id": "opencode",
       "logo": "https://models.dev/logos/opencode.svg",
-      "modelCount": 148,
+      "modelCount": 149,
       "name": "OpenCode",
       "protocol": "openai",
       "responses": false
@@ -3321,9 +3321,9 @@
     }
   ],
   "source": {
-    "catalogSha256": "5e0e2e27c4b784b9d64392427d5e02201454016632925281f07f1855de7ea8ca",
-    "generatedAt": "2026-12-06T11:57:56Z",
+    "catalogSha256": "13b860d1c07108d4915dd8b1f4e3012a8e47792aff820245b7d5680608c6d6f0",
+    "generatedAt": "2026-12-07T13:31:33Z",
     "repository": "https://github.com/anomalyco/models.dev",
-    "revision": "a65123cb5d2ee03b7df5a6a78d40a689fb3fa293"
+    "revision": "e1479c2cb1530ba6061f43806fac0527706663d8"
   }
 }
