@@ -133,7 +133,7 @@
       "documentationUrl": "https://docs.aimlapi.com",
       "id": "aimlapi",
       "logo": "https://models.dev/logos/aimlapi.svg",
-      "modelCount": 150,
+      "modelCount": 149,
       "name": "AI/ML API",
       "protocol": "openai",
       "responses": false
@@ -204,7 +204,7 @@
       "documentationUrl": "https://www.alibabacloud.com/help/en/model-studio/models",
       "id": "alibaba-cn",
       "logo": "https://models.dev/logos/alibaba-cn.svg",
-      "modelCount": 71,
+      "modelCount": 72,
       "name": "Alibaba (China)",
       "protocol": "openai",
       "responses": false
@@ -234,7 +234,7 @@
       "documentationUrl": "https://www.alibabacloud.com/help/en/model-studio/token-plan-overview",
       "id": "alibaba-token-plan",
       "logo": "https://models.dev/logos/alibaba-token-plan.svg",
-      "modelCount": 28,
+      "modelCount": 29,
       "name": "Alibaba Token Plan",
       "protocol": "openai",
       "responses": false
@@ -244,7 +244,7 @@
       "documentationUrl": "https://www.alibabacloud.com/help/zh/model-studio/token-plan-overview",
       "id": "alibaba-token-plan-cn",
       "logo": "https://models.dev/logos/alibaba-token-plan-cn.svg",
-      "modelCount": 28,
+      "modelCount": 29,
       "name": "Alibaba Token Plan (China)",
       "protocol": "openai",
       "responses": false
@@ -653,7 +653,7 @@
       "documentationUrl": "https://concentrate.ai/docs",
       "id": "concentrate",
       "logo": "https://models.dev/logos/concentrate.svg",
-      "modelCount": 165,
+      "modelCount": 166,
       "name": "Concentrate",
       "protocol": "openai",
       "responses": false
@@ -903,7 +903,7 @@
       "documentationUrl": "https://fireworks.ai/docs/",
       "id": "fireworks-ai",
       "logo": "https://models.dev/logos/fireworks-ai.svg",
-      "modelCount": 45,
+      "modelCount": 62,
       "name": "Fireworks AI",
       "protocol": "openai",
       "responses": false
@@ -1381,7 +1381,7 @@
       "documentationUrl": "https://kenari.id/docs",
       "id": "kenari",
       "logo": "https://models.dev/logos/kenari.svg",
-      "modelCount": 85,
+      "modelCount": 84,
       "name": "Kenari",
       "protocol": "openai",
       "responses": false
@@ -1391,7 +1391,7 @@
       "documentationUrl": "https://kilo.ai",
       "id": "kilo",
       "logo": "https://models.dev/logos/kilo.svg",
-      "modelCount": 471,
+      "modelCount": 470,
       "name": "Kilo Gateway",
       "protocol": "openai",
       "responses": false
@@ -1521,7 +1521,7 @@
       "documentationUrl": "https://llmgateway.io/docs",
       "id": "llmgateway",
       "logo": "https://models.dev/logos/llmgateway.svg",
-      "modelCount": 223,
+      "modelCount": 222,
       "name": "DevPass (LLM Gateway)",
       "protocol": "openai",
       "responses": false
@@ -1531,7 +1531,7 @@
       "documentationUrl": "https://llmgateway.io/docs",
       "id": "llmgateway-providers",
       "logo": "https://models.dev/logos/llmgateway-providers.svg",
-      "modelCount": 523,
+      "modelCount": 519,
       "name": "LLM Gateway",
       "protocol": "openai",
       "responses": false
@@ -1875,7 +1875,7 @@
       "documentationUrl": "https://docs.nano-gpt.com",
       "id": "nano-gpt",
       "logo": "https://models.dev/logos/nano-gpt.svg",
-      "modelCount": 624,
+      "modelCount": 632,
       "name": "NanoGPT",
       "protocol": "openai",
       "responses": false
@@ -1976,7 +1976,7 @@
       "documentationUrl": "https://docs.api.nvidia.com/nim/",
       "id": "nvidia",
       "logo": "https://models.dev/logos/nvidia.svg",
-      "modelCount": 31,
+      "modelCount": 32,
       "name": "Nvidia",
       "protocol": "openai",
       "responses": false
@@ -2059,7 +2059,7 @@
       "documentationUrl": "https://opencode.ai/v2/docs/console/models/",
       "id": "opencode",
       "logo": "https://models.dev/logos/opencode.svg",
-      "modelCount": 152,
+      "modelCount": 153,
       "name": "OpenCode",
       "protocol": "openai",
       "responses": false
@@ -2090,7 +2090,7 @@
       "documentationUrl": "https://openrouter.ai/models",
       "id": "openrouter",
       "logo": "https://models.dev/logos/openrouter.svg",
-      "modelCount": 371,
+      "modelCount": 370,
       "name": "OpenRouter",
       "protocol": "openai",
       "responses": false
@@ -2110,7 +2110,7 @@
       "documentationUrl": "https://docs.orcarouter.ai",
       "id": "orcarouter",
       "logo": "https://models.dev/logos/orcarouter.svg",
-      "modelCount": 139,
+      "modelCount": 140,
       "name": "OrcaRouter",
       "protocol": "openai",
       "responses": false
@@ -2784,7 +2784,7 @@
       "documentationUrl": "https://cloud.tencent.com/document/product/1823/130050",
       "id": "tencent-tokenhub",
       "logo": "https://models.dev/logos/tencent-tokenhub.svg",
-      "modelCount": 33,
+      "modelCount": 34,
       "name": "Tencent TokenHub",
       "protocol": "openai",
       "responses": false
@@ -2794,7 +2794,7 @@
       "documentationUrl": "https://docs.tensorx.ai/",
       "id": "tensorx",
       "logo": "https://models.dev/logos/tensorx.svg",
-      "modelCount": 25,
+      "modelCount": 26,
       "name": "TensorX",
       "protocol": "openai",
       "responses": false
@@ -2865,7 +2865,7 @@
       "documentationUrl": "https://docs.together.ai/docs/serverless-models",
       "id": "togetherai",
       "logo": "https://models.dev/logos/togetherai.svg",
-      "modelCount": 27,
+      "modelCount": 24,
       "name": "Together AI",
       "protocol": "openai",
       "responses": false
@@ -3341,9 +3341,9 @@
     }
   ],
   "source": {
-    "catalogSha256": "8159bb7d4b54fbc2caeed19c808e07ac7c587e623b6020017f1e8cc09df6a778",
-    "generatedAt": "2026-12-09T16:48:35Z",
+    "catalogSha256": "6edda98158a5fc8460c90c27a6bcd79ae774500b0ee32ce0cad7bfb14c99a421",
+    "generatedAt": "2026-12-10T18:16:32Z",
     "repository": "https://github.com/anomalyco/models.dev",
-    "revision": "88b9bcc200d4dbc4753e4c8e7f5910977af06213"
+    "revision": "abff010847a7658841dd122a4f2c1805f89f5831"
   }
 }
