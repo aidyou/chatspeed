@@ -133,7 +133,7 @@
       "documentationUrl": "https://docs.aimlapi.com",
       "id": "aimlapi",
       "logo": "https://models.dev/logos/aimlapi.svg",
-      "modelCount": 149,
+      "modelCount": 145,
       "name": "AI/ML API",
       "protocol": "openai",
       "responses": false
@@ -622,7 +622,7 @@
       "documentationUrl": "https://developers.cloudflare.com/workers-ai/models/",
       "id": "cloudflare-workers-ai",
       "logo": "https://models.dev/logos/cloudflare-workers-ai.svg",
-      "modelCount": 19,
+      "modelCount": 18,
       "name": "Cloudflare Workers AI",
       "protocol": "openai",
       "responses": false
@@ -822,7 +822,7 @@
       "documentationUrl": "https://docs.edenai.co",
       "id": "edenai",
       "logo": "https://models.dev/logos/edenai.svg",
-      "modelCount": 262,
+      "modelCount": 265,
       "name": "Eden AI",
       "protocol": "openai",
       "responses": false
@@ -2110,7 +2110,7 @@
       "documentationUrl": "https://docs.orcarouter.ai",
       "id": "orcarouter",
       "logo": "https://models.dev/logos/orcarouter.svg",
-      "modelCount": 140,
+      "modelCount": 141,
       "name": "OrcaRouter",
       "protocol": "openai",
       "responses": false
@@ -2490,7 +2490,7 @@
       "documentationUrl": "https://saygm.com",
       "id": "saygm",
       "logo": "https://models.dev/logos/saygm.svg",
-      "modelCount": 63,
+      "modelCount": 64,
       "name": "SayGM",
       "protocol": "openai",
       "responses": false
@@ -3352,9 +3352,9 @@
     }
   ],
   "source": {
-    "catalogSha256": "bb5ecd3ce8a640c1c063cbcb6148742bcdeff1509935f652ff70295fdaf56611",
-    "generatedAt": "2026-12-12T18:17:49Z",
+    "catalogSha256": "da9216be969d5f7bea6dbb8bc05032bb010113cc3a6903a3a2c3e6302b1c8050",
+    "generatedAt": "2026-12-13T17:48:58Z",
     "repository": "https://github.com/anomalyco/models.dev",
-    "revision": "5ef9a4315cdf9e2e953e290f54853664b8511777"
+    "revision": "2754b68e96daae1055b50611832e8db9f9860325"
   }
 }
