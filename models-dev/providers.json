@@ -133,7 +133,7 @@
       "documentationUrl": "https://docs.aimlapi.com",
       "id": "aimlapi",
       "logo": "https://models.dev/logos/aimlapi.svg",
-      "modelCount": 145,
+      "modelCount": 137,
       "name": "AI/ML API",
       "protocol": "openai",
       "responses": false
@@ -653,7 +653,7 @@
       "documentationUrl": "https://concentrate.ai/docs",
       "id": "concentrate",
       "logo": "https://models.dev/logos/concentrate.svg",
-      "modelCount": 166,
+      "modelCount": 167,
       "name": "Concentrate",
       "protocol": "openai",
       "responses": false
@@ -903,7 +903,7 @@
       "documentationUrl": "https://fireworks.ai/docs/",
       "id": "fireworks-ai",
       "logo": "https://models.dev/logos/fireworks-ai.svg",
-      "modelCount": 65,
+      "modelCount": 67,
       "name": "Fireworks AI",
       "protocol": "openai",
       "responses": false
@@ -974,7 +974,7 @@
       "documentationUrl": "https://docs.github.com/en/copilot",
       "id": "github-copilot",
       "logo": "https://models.dev/logos/github-copilot.svg",
-      "modelCount": 34,
+      "modelCount": 31,
       "name": "GitHub Copilot",
       "protocol": "openai",
       "responses": false
@@ -1161,7 +1161,7 @@
       "documentationUrl": "https://hyper.charm.land",
       "id": "hyper",
       "logo": "https://models.dev/logos/hyper.svg",
-      "modelCount": 24,
+      "modelCount": 25,
       "name": "Charm Hyper",
       "protocol": "openai",
       "responses": false
@@ -1381,7 +1381,7 @@
       "documentationUrl": "https://kenari.id/docs",
       "id": "kenari",
       "logo": "https://models.dev/logos/kenari.svg",
-      "modelCount": 83,
+      "modelCount": 82,
       "name": "Kenari",
       "protocol": "openai",
       "responses": false
@@ -1391,7 +1391,7 @@
       "documentationUrl": "https://kilo.ai",
       "id": "kilo",
       "logo": "https://models.dev/logos/kilo.svg",
-      "modelCount": 461,
+      "modelCount": 463,
       "name": "Kilo Gateway",
       "protocol": "openai",
       "responses": false
@@ -1401,7 +1401,7 @@
       "documentationUrl": "https://docs.kimchi.dev/docs/model-apis-pricing",
       "id": "kimchi",
       "logo": "https://models.dev/logos/kimchi.svg",
-      "modelCount": 12,
+      "modelCount": 13,
       "name": "Kimchi Inference",
       "protocol": "openai",
       "responses": false
@@ -1661,7 +1661,7 @@
       "documentationUrl": "https://docs.merge.dev/merge-gateway",
       "id": "merge-gateway",
       "logo": "https://models.dev/logos/merge-gateway.svg",
-      "modelCount": 222,
+      "modelCount": 223,
       "name": "Merge Gateway",
       "responses": false
     },
@@ -1875,7 +1875,7 @@
       "documentationUrl": "https://docs.nano-gpt.com",
       "id": "nano-gpt",
       "logo": "https://models.dev/logos/nano-gpt.svg",
-      "modelCount": 608,
+      "modelCount": 610,
       "name": "NanoGPT",
       "protocol": "openai",
       "responses": false
@@ -2069,7 +2069,7 @@
       "documentationUrl": "https://opencode.ai/v2/docs/console/go/",
       "id": "opencode-go",
       "logo": "https://models.dev/logos/opencode-go.svg",
-      "modelCount": 50,
+      "modelCount": 51,
       "name": "OpenCode Go",
       "protocol": "openai",
       "responses": false
@@ -2090,7 +2090,7 @@
       "documentationUrl": "https://openrouter.ai/models",
       "id": "openrouter",
       "logo": "https://models.dev/logos/openrouter.svg",
-      "modelCount": 367,
+      "modelCount": 370,
       "name": "OpenRouter",
       "protocol": "openai",
       "responses": false
@@ -2876,7 +2876,7 @@
       "documentationUrl": "https://docs.together.ai/docs/serverless-models",
       "id": "togetherai",
       "logo": "https://models.dev/logos/togetherai.svg",
-      "modelCount": 20,
+      "modelCount": 21,
       "name": "Together AI",
       "protocol": "openai",
       "responses": false
@@ -3164,7 +3164,7 @@
       "documentationUrl": "https://docs.coreweave.com/products/inference/serverless",
       "id": "wandb",
       "logo": "https://models.dev/logos/wandb.svg",
-      "modelCount": 24,
+      "modelCount": 25,
       "name": "CoreWeave",
       "protocol": "openai",
       "responses": false
@@ -3352,9 +3352,9 @@
     }
   ],
   "source": {
-    "catalogSha256": "2d3688f5b11b8e16eb22951670ecb9d5eec26eef101b027e2fca7c9cf95e800a",
-    "generatedAt": "2026-12-15T23:10:47Z",
+    "catalogSha256": "4b3e00c6cc55c6ed54e43ce7b9bfef10e074e6b9ce6a8b0087cd9ede5626504a",
+    "generatedAt": "2026-12-16T14:26:22Z",
     "repository": "https://github.com/anomalyco/models.dev",
-    "revision": "aa491694125e1054a671b123f3aafb4a295d88ec"
+    "revision": "50547d8e8845720cd5a7120ec922aa808a55b9cf"
   }
 }
