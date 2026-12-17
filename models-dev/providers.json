@@ -173,7 +173,7 @@
       "documentationUrl": "https://docs.aixy-gateway.com/integrations/overview",
       "id": "aixy",
       "logo": "https://models.dev/logos/aixy.svg",
-      "modelCount": 19,
+      "modelCount": 23,
       "name": "Aixy",
       "protocol": "openai",
       "responses": true
@@ -204,7 +204,7 @@
       "documentationUrl": "https://www.alibabacloud.com/help/en/model-studio/models",
       "id": "alibaba-cn",
       "logo": "https://models.dev/logos/alibaba-cn.svg",
-      "modelCount": 74,
+      "modelCount": 75,
       "name": "Alibaba (China)",
       "protocol": "openai",
       "responses": false
@@ -285,7 +285,7 @@
       "documentationUrl": "https://developer.amd.com.cn/radeon/tokenfactory",
       "id": "amd",
       "logo": "https://models.dev/logos/amd.svg",
-      "modelCount": 12,
+      "modelCount": 13,
       "name": "AMD Token Factory (China)",
       "protocol": "openai",
       "responses": false
@@ -395,7 +395,7 @@
       "documentationUrl": "https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/models",
       "id": "azure",
       "logo": "https://models.dev/logos/azure.svg",
-      "modelCount": 104,
+      "modelCount": 105,
       "name": "Azure",
       "responses": false
     },
@@ -403,7 +403,7 @@
       "documentationUrl": "https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/models",
       "id": "azure-cognitive-services",
       "logo": "https://models.dev/logos/azure-cognitive-services.svg",
-      "modelCount": 104,
+      "modelCount": 105,
       "name": "Azure Cognitive Services",
       "responses": false
     },
@@ -435,7 +435,7 @@
       "documentationUrl": "https://docs.baseten.co/inference/model-apis/overview",
       "id": "baseten",
       "logo": "https://models.dev/logos/baseten.svg",
-      "modelCount": 20,
+      "modelCount": 21,
       "name": "Baseten",
       "protocol": "openai",
       "responses": false
@@ -603,7 +603,7 @@
       "documentationUrl": "https://docs.cloudferro.com/en/latest/sherlock/sherlock.html",
       "id": "cloudferro-sherlock",
       "logo": "https://models.dev/logos/cloudferro-sherlock.svg",
-      "modelCount": 5,
+      "modelCount": 4,
       "name": "CloudFerro Sherlock",
       "protocol": "openai",
       "responses": false
@@ -612,7 +612,7 @@
       "documentationUrl": "https://developers.cloudflare.com/ai-gateway/",
       "id": "cloudflare-ai-gateway",
       "logo": "https://models.dev/logos/cloudflare-ai-gateway.svg",
-      "modelCount": 80,
+      "modelCount": 81,
       "name": "Cloudflare AI Gateway",
       "responses": false
     },
@@ -683,7 +683,7 @@
       "documentationUrl": "https://api.cortecs.ai/v1/models",
       "id": "cortecs",
       "logo": "https://models.dev/logos/cortecs.svg",
-      "modelCount": 116,
+      "modelCount": 117,
       "name": "Cortecs",
       "protocol": "openai",
       "responses": false
@@ -723,7 +723,7 @@
       "documentationUrl": "https://docs.databricks.com/aws/en/machine-learning/foundation-models/",
       "id": "databricks",
       "logo": "https://models.dev/logos/databricks.svg",
-      "modelCount": 62,
+      "modelCount": 64,
       "name": "Databricks",
       "protocol": "openai",
       "responses": false
@@ -822,7 +822,7 @@
       "documentationUrl": "https://docs.edenai.co",
       "id": "edenai",
       "logo": "https://models.dev/logos/edenai.svg",
-      "modelCount": 270,
+      "modelCount": 268,
       "name": "Eden AI",
       "protocol": "openai",
       "responses": false
@@ -832,7 +832,7 @@
       "documentationUrl": "https://docs.empiriolabs.ai",
       "id": "empiriolabs",
       "logo": "https://models.dev/logos/empiriolabs.svg",
-      "modelCount": 71,
+      "modelCount": 72,
       "name": "EmpirioLabs AI",
       "protocol": "openai",
       "responses": false
@@ -903,7 +903,7 @@
       "documentationUrl": "https://fireworks.ai/docs/",
       "id": "fireworks-ai",
       "logo": "https://models.dev/logos/fireworks-ai.svg",
-      "modelCount": 67,
+      "modelCount": 68,
       "name": "Fireworks AI",
       "protocol": "openai",
       "responses": false
@@ -1049,7 +1049,7 @@
       "documentationUrl": "https://docs.greenpt.ai",
       "id": "greenpt",
       "logo": "https://models.dev/logos/greenpt.svg",
-      "modelCount": 43,
+      "modelCount": 44,
       "name": "GreenPT",
       "protocol": "openai",
       "responses": false
@@ -1381,7 +1381,7 @@
       "documentationUrl": "https://kenari.id/docs",
       "id": "kenari",
       "logo": "https://models.dev/logos/kenari.svg",
-      "modelCount": 82,
+      "modelCount": 83,
       "name": "Kenari",
       "protocol": "openai",
       "responses": false
@@ -1391,7 +1391,7 @@
       "documentationUrl": "https://kilo.ai",
       "id": "kilo",
       "logo": "https://models.dev/logos/kilo.svg",
-      "modelCount": 463,
+      "modelCount": 462,
       "name": "Kilo Gateway",
       "protocol": "openai",
       "responses": false
@@ -1521,7 +1521,7 @@
       "documentationUrl": "https://llmgateway.io/docs",
       "id": "llmgateway",
       "logo": "https://models.dev/logos/llmgateway.svg",
-      "modelCount": 226,
+      "modelCount": 225,
       "name": "DevPass (LLM Gateway)",
       "protocol": "openai",
       "responses": false
@@ -1531,7 +1531,7 @@
       "documentationUrl": "https://llmgateway.io/docs",
       "id": "llmgateway-providers",
       "logo": "https://models.dev/logos/llmgateway-providers.svg",
-      "modelCount": 534,
+      "modelCount": 522,
       "name": "LLM Gateway",
       "protocol": "openai",
       "responses": false
@@ -1601,7 +1601,7 @@
       "documentationUrl": "https://docs.lyceum.technology/docs/inference/serverless",
       "id": "lyceum",
       "logo": "https://models.dev/logos/lyceum.svg",
-      "modelCount": 9,
+      "modelCount": 11,
       "name": "Lyceum",
       "protocol": "openai",
       "responses": false
@@ -1641,7 +1641,7 @@
       "documentationUrl": "https://melious.ai/docs/reference/models",
       "id": "melious",
       "logo": "https://models.dev/logos/melious.svg",
-      "modelCount": 8,
+      "modelCount": 10,
       "name": "Melious",
       "protocol": "openai",
       "responses": false
@@ -1804,7 +1804,7 @@
       "documentationUrl": "https://moneo.one/api.html",
       "id": "moneo",
       "logo": "https://models.dev/logos/moneo.svg",
-      "modelCount": 9,
+      "modelCount": 13,
       "name": "Moneo",
       "protocol": "openai",
       "responses": false
@@ -1875,7 +1875,7 @@
       "documentationUrl": "https://docs.nano-gpt.com",
       "id": "nano-gpt",
       "logo": "https://models.dev/logos/nano-gpt.svg",
-      "modelCount": 610,
+      "modelCount": 606,
       "name": "NanoGPT",
       "protocol": "openai",
       "responses": false
@@ -1885,7 +1885,7 @@
       "documentationUrl": "https://docs.near.ai/",
       "id": "nearai",
       "logo": "https://models.dev/logos/nearai.svg",
-      "modelCount": 57,
+      "modelCount": 58,
       "name": "NEAR AI Cloud",
       "protocol": "openai",
       "responses": false
@@ -1965,7 +1965,7 @@
       "documentationUrl": "https://novita.ai/docs/guides/introduction",
       "id": "novita-ai",
       "logo": "https://models.dev/logos/novita-ai.svg",
-      "modelCount": 76,
+      "modelCount": 77,
       "name": "Novita AI",
       "protocol": "openai",
       "responses": false
@@ -2272,7 +2272,7 @@
       "documentationUrl": "https://docs.privatemode.ai/models/overview/",
       "id": "privatemode-ai",
       "logo": "https://models.dev/logos/privatemode-ai.svg",
-      "modelCount": 9,
+      "modelCount": 10,
       "name": "Privatemode",
       "protocol": "openai",
       "responses": false
@@ -2361,7 +2361,7 @@
       "documentationUrl": "https://requesty.ai/solution/llm-routing/models",
       "id": "requesty",
       "logo": "https://models.dev/logos/requesty.svg",
-      "modelCount": 213,
+      "modelCount": 214,
       "name": "Requesty",
       "protocol": "openai",
       "responses": false
@@ -2480,7 +2480,7 @@
       "documentationUrl": "https://docs.sarvam.ai/api/token-factory/models",
       "id": "sarvam",
       "logo": "https://models.dev/logos/sarvam.svg",
-      "modelCount": 7,
+      "modelCount": 9,
       "name": "Sarvam AI",
       "protocol": "openai",
       "responses": false
@@ -2805,7 +2805,7 @@
       "documentationUrl": "https://docs.tensorx.ai/",
       "id": "tensorx",
       "logo": "https://models.dev/logos/tensorx.svg",
-      "modelCount": 27,
+      "modelCount": 28,
       "name": "TensorX",
       "protocol": "openai",
       "responses": false
@@ -2835,7 +2835,7 @@
       "documentationUrl": "https://therouter.ai/docs/quickstart/",
       "id": "therouter",
       "logo": "https://models.dev/logos/therouter.svg",
-      "modelCount": 1,
+      "modelCount": 2,
       "name": "TheRouter",
       "protocol": "openai",
       "responses": false
@@ -2855,7 +2855,7 @@
       "documentationUrl": "https://docs.tinfoil.sh",
       "id": "tinfoil",
       "logo": "https://models.dev/logos/tinfoil.svg",
-      "modelCount": 9,
+      "modelCount": 10,
       "name": "Tinfoil",
       "protocol": "openai",
       "responses": false
@@ -3055,7 +3055,7 @@
       "documentationUrl": "https://docs.venice.ai",
       "id": "venice",
       "logo": "https://models.dev/logos/venice.svg",
-      "modelCount": 131,
+      "modelCount": 132,
       "name": "Venice AI",
       "responses": false
     },
@@ -3063,7 +3063,7 @@
       "documentationUrl": "https://github.com/vercel/ai/tree/5eb85cc45a259553501f535b8ac79a77d0e79223/packages/gateway",
       "id": "vercel",
       "logo": "https://models.dev/logos/vercel.svg",
-      "modelCount": 425,
+      "modelCount": 424,
       "name": "Vercel AI Gateway",
       "responses": false
     },
@@ -3352,9 +3352,9 @@
     }
   ],
   "source": {
-    "catalogSha256": "4b3e00c6cc55c6ed54e43ce7b9bfef10e074e6b9ce6a8b0087cd9ede5626504a",
-    "generatedAt": "2026-12-16T14:26:22Z",
+    "catalogSha256": "33179dae5f553af79f5b1080d4cc31784df893ed9c4107c029d401ccce670d04",
+    "generatedAt": "2026-12-17T09:54:38Z",
     "repository": "https://github.com/anomalyco/models.dev",
-    "revision": "50547d8e8845720cd5a7120ec922aa808a55b9cf"
+    "revision": "31ae65c3032e54d9378ddd7dcaa13c6a62bed1de"
   }
 }
