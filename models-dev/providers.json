@@ -35,7 +35,7 @@
       "documentationUrl": "https://docs.abliteration.ai/models",
       "id": "abliteration-ai",
       "logo": "https://models.dev/logos/abliteration-ai.svg",
-      "modelCount": 4,
+      "modelCount": 5,
       "name": "abliteration.ai",
       "protocol": "openai",
       "responses": false
@@ -295,7 +295,7 @@
       "documentationUrl": "https://notebooks.amd.com/tokenlab",
       "id": "amd-tokenlab",
       "logo": "https://models.dev/logos/amd-tokenlab.svg",
-      "modelCount": 7,
+      "modelCount": 8,
       "name": "AMD Token Lab (Global)",
       "protocol": "openai",
       "responses": false
@@ -395,7 +395,7 @@
       "documentationUrl": "https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/models",
       "id": "azure",
       "logo": "https://models.dev/logos/azure.svg",
-      "modelCount": 105,
+      "modelCount": 110,
       "name": "Azure",
       "responses": false
     },
@@ -403,7 +403,7 @@
       "documentationUrl": "https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/models",
       "id": "azure-cognitive-services",
       "logo": "https://models.dev/logos/azure-cognitive-services.svg",
-      "modelCount": 105,
+      "modelCount": 110,
       "name": "Azure Cognitive Services",
       "responses": false
     },
@@ -563,7 +563,7 @@
       "documentationUrl": "https://llm.chutes.ai/v1/models",
       "id": "chutes",
       "logo": "https://models.dev/logos/chutes.svg",
-      "modelCount": 24,
+      "modelCount": 25,
       "name": "Chutes",
       "protocol": "openai",
       "responses": false
@@ -622,7 +622,7 @@
       "documentationUrl": "https://developers.cloudflare.com/workers-ai/models/",
       "id": "cloudflare-workers-ai",
       "logo": "https://models.dev/logos/cloudflare-workers-ai.svg",
-      "modelCount": 19,
+      "modelCount": 18,
       "name": "Cloudflare Workers AI",
       "protocol": "openai",
       "responses": false
@@ -732,7 +732,7 @@
       "documentationUrl": "https://deepinfra.com/models",
       "id": "deepinfra",
       "logo": "https://models.dev/logos/deepinfra.svg",
-      "modelCount": 80,
+      "modelCount": 81,
       "name": "Deep Infra",
       "responses": false
     },
@@ -852,7 +852,7 @@
       "documentationUrl": "https://docs.entrim.ai/model-api/",
       "id": "entrim",
       "logo": "https://models.dev/logos/entrim.svg",
-      "modelCount": 4,
+      "modelCount": 9,
       "name": "Entrim",
       "protocol": "openai",
       "responses": false
@@ -903,7 +903,7 @@
       "documentationUrl": "https://fireworks.ai/docs/",
       "id": "fireworks-ai",
       "logo": "https://models.dev/logos/fireworks-ai.svg",
-      "modelCount": 72,
+      "modelCount": 73,
       "name": "Fireworks AI",
       "protocol": "openai",
       "responses": false
@@ -1060,7 +1060,7 @@
       "documentationUrl": "https://console.groq.com/docs/models",
       "id": "groq",
       "logo": "https://models.dev/logos/groq.svg",
-      "modelCount": 13,
+      "modelCount": 11,
       "name": "Groq",
       "protocol": "openai",
       "responses": false
@@ -1141,7 +1141,7 @@
       "documentationUrl": "https://huggingface.co/docs/inference-providers",
       "id": "huggingface",
       "logo": "https://models.dev/logos/huggingface.svg",
-      "modelCount": 112,
+      "modelCount": 113,
       "name": "Hugging Face",
       "protocol": "huggingface",
       "responses": false
@@ -1211,7 +1211,7 @@
       "documentationUrl": "https://infer.flow7.org/opencode",
       "id": "infer",
       "logo": "https://models.dev/logos/infer.svg",
-      "modelCount": 10,
+      "modelCount": 27,
       "name": "Infer by Flow7",
       "protocol": "openai",
       "responses": true
@@ -1391,7 +1391,7 @@
       "documentationUrl": "https://kilo.ai",
       "id": "kilo",
       "logo": "https://models.dev/logos/kilo.svg",
-      "modelCount": 470,
+      "modelCount": 468,
       "name": "Kilo Gateway",
       "protocol": "openai",
       "responses": false
@@ -1521,7 +1521,7 @@
       "documentationUrl": "https://llmgateway.io/docs",
       "id": "llmgateway",
       "logo": "https://models.dev/logos/llmgateway.svg",
-      "modelCount": 231,
+      "modelCount": 233,
       "name": "DevPass (LLM Gateway)",
       "protocol": "openai",
       "responses": false
@@ -1531,7 +1531,7 @@
       "documentationUrl": "https://llmgateway.io/docs",
       "id": "llmgateway-providers",
       "logo": "https://models.dev/logos/llmgateway-providers.svg",
-      "modelCount": 533,
+      "modelCount": 540,
       "name": "LLM Gateway",
       "protocol": "openai",
       "responses": false
@@ -1885,7 +1885,7 @@
       "documentationUrl": "https://docs.near.ai/",
       "id": "nearai",
       "logo": "https://models.dev/logos/nearai.svg",
-      "modelCount": 58,
+      "modelCount": 60,
       "name": "NEAR AI Cloud",
       "protocol": "openai",
       "responses": false
@@ -1976,7 +1976,7 @@
       "documentationUrl": "https://docs.api.nvidia.com/nim/",
       "id": "nvidia",
       "logo": "https://models.dev/logos/nvidia.svg",
-      "modelCount": 28,
+      "modelCount": 23,
       "name": "Nvidia",
       "protocol": "openai",
       "responses": false
@@ -2016,7 +2016,7 @@
       "documentationUrl": "https://ofox.ai/docs",
       "id": "ofox",
       "logo": "https://models.dev/logos/ofox.svg",
-      "modelCount": 105,
+      "modelCount": 106,
       "name": "Ofox",
       "protocol": "openai",
       "responses": false
@@ -2059,7 +2059,7 @@
       "documentationUrl": "https://opencode.ai/v2/docs/console/models/",
       "id": "opencode",
       "logo": "https://models.dev/logos/opencode.svg",
-      "modelCount": 159,
+      "modelCount": 162,
       "name": "OpenCode",
       "protocol": "openai",
       "responses": false
@@ -2069,7 +2069,7 @@
       "documentationUrl": "https://opencode.ai/v2/docs/console/go/",
       "id": "opencode-go",
       "logo": "https://models.dev/logos/opencode-go.svg",
-      "modelCount": 51,
+      "modelCount": 53,
       "name": "OpenCode Go",
       "protocol": "openai",
       "responses": false
@@ -2090,7 +2090,7 @@
       "documentationUrl": "https://openrouter.ai/models",
       "id": "openrouter",
       "logo": "https://models.dev/logos/openrouter.svg",
-      "modelCount": 374,
+      "modelCount": 375,
       "name": "OpenRouter",
       "protocol": "openai",
       "responses": false
@@ -2282,7 +2282,7 @@
       "documentationUrl": "https://proxystacks.com/en/docs/opencode",
       "id": "proxystacks",
       "logo": "https://models.dev/logos/proxystacks.svg",
-      "modelCount": 4,
+      "modelCount": 21,
       "name": "ProxyStacks Relay",
       "protocol": "openai",
       "responses": false
@@ -3063,7 +3063,7 @@
       "documentationUrl": "https://github.com/vercel/ai/tree/5eb85cc45a259553501f535b8ac79a77d0e79223/packages/gateway",
       "id": "vercel",
       "logo": "https://models.dev/logos/vercel.svg",
-      "modelCount": 428,
+      "modelCount": 424,
       "name": "Vercel AI Gateway",
       "responses": false
     },
@@ -3352,9 +3352,9 @@
     }
   ],
   "source": {
-    "catalogSha256": "6e19b1baf481dd9ffb252f8fa6b61c35b541b2d79078d592370d1546f92d9a8c",
-    "generatedAt": "2026-12-19T09:16:13Z",
+    "catalogSha256": "a72a35d4e2feed5c5eefafe682f2cdad062b50ddd737eaba1c1e83c84bde92fb",
+    "generatedAt": "2026-12-20T09:25:50Z",
     "repository": "https://github.com/anomalyco/models.dev",
-    "revision": "e3c9e7e10f477e01ca431ecf37a4f1c5c5d45942"
+    "revision": "77a04af251306262e8d534afbd0d2287eea04bee"
   }
 }
