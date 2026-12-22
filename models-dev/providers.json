@@ -15,7 +15,7 @@
       "documentationUrl": "https://abacus.ai/help/api",
       "id": "abacus",
       "logo": "https://models.dev/logos/abacus.svg",
-      "modelCount": 86,
+      "modelCount": 88,
       "name": "Abacus",
       "protocol": "openai",
       "responses": false
@@ -316,7 +316,7 @@
       "documentationUrl": "https://docs.anthropic.com/en/docs/about-claude/models",
       "id": "anthropic",
       "logo": "https://models.dev/logos/anthropic.svg",
-      "modelCount": 16,
+      "modelCount": 18,
       "name": "Anthropic",
       "protocol": "claude",
       "responses": false
@@ -395,7 +395,7 @@
       "documentationUrl": "https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/models",
       "id": "azure",
       "logo": "https://models.dev/logos/azure.svg",
-      "modelCount": 110,
+      "modelCount": 112,
       "name": "Azure",
       "responses": false
     },
@@ -403,7 +403,7 @@
       "documentationUrl": "https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/models",
       "id": "azure-cognitive-services",
       "logo": "https://models.dev/logos/azure-cognitive-services.svg",
-      "modelCount": 110,
+      "modelCount": 112,
       "name": "Azure Cognitive Services",
       "responses": false
     },
@@ -612,7 +612,7 @@
       "documentationUrl": "https://developers.cloudflare.com/ai-gateway/",
       "id": "cloudflare-ai-gateway",
       "logo": "https://models.dev/logos/cloudflare-ai-gateway.svg",
-      "modelCount": 83,
+      "modelCount": 85,
       "name": "Cloudflare AI Gateway",
       "responses": false
     },
@@ -622,7 +622,7 @@
       "documentationUrl": "https://developers.cloudflare.com/workers-ai/models/",
       "id": "cloudflare-workers-ai",
       "logo": "https://models.dev/logos/cloudflare-workers-ai.svg",
-      "modelCount": 18,
+      "modelCount": 19,
       "name": "Cloudflare Workers AI",
       "protocol": "openai",
       "responses": false
@@ -653,7 +653,7 @@
       "documentationUrl": "https://concentrate.ai/docs",
       "id": "concentrate",
       "logo": "https://models.dev/logos/concentrate.svg",
-      "modelCount": 167,
+      "modelCount": 169,
       "name": "Concentrate",
       "protocol": "openai",
       "responses": false
@@ -822,7 +822,7 @@
       "documentationUrl": "https://docs.edenai.co",
       "id": "edenai",
       "logo": "https://models.dev/logos/edenai.svg",
-      "modelCount": 270,
+      "modelCount": 274,
       "name": "Eden AI",
       "protocol": "openai",
       "responses": false
@@ -832,7 +832,7 @@
       "documentationUrl": "https://docs.empiriolabs.ai",
       "id": "empiriolabs",
       "logo": "https://models.dev/logos/empiriolabs.svg",
-      "modelCount": 72,
+      "modelCount": 83,
       "name": "EmpirioLabs AI",
       "protocol": "openai",
       "responses": false
@@ -882,7 +882,7 @@
       "documentationUrl": "https://fastrouter.ai/models",
       "id": "fastrouter",
       "logo": "https://models.dev/logos/fastrouter.svg",
-      "modelCount": 60,
+      "modelCount": 72,
       "name": "FastRouter",
       "protocol": "openai",
       "responses": false
@@ -974,7 +974,7 @@
       "documentationUrl": "https://docs.github.com/en/copilot",
       "id": "github-copilot",
       "logo": "https://models.dev/logos/github-copilot.svg",
-      "modelCount": 30,
+      "modelCount": 32,
       "name": "GitHub Copilot",
       "protocol": "openai",
       "responses": false
@@ -1022,7 +1022,7 @@
       "documentationUrl": "https://cloud.google.com/vertex-ai/generative-ai/docs/models",
       "id": "google-vertex",
       "logo": "https://models.dev/logos/google-vertex.svg",
-      "modelCount": 50,
+      "modelCount": 52,
       "name": "Vertex",
       "responses": false
     },
@@ -1030,7 +1030,7 @@
       "documentationUrl": "https://cloud.google.com/vertex-ai/generative-ai/docs/partner-models/claude",
       "id": "google-vertex-anthropic",
       "logo": "https://models.dev/logos/google-vertex-anthropic.svg",
-      "modelCount": 14,
+      "modelCount": 16,
       "name": "Vertex (Anthropic)",
       "responses": false
     },
@@ -1381,7 +1381,7 @@
       "documentationUrl": "https://kenari.id/docs",
       "id": "kenari",
       "logo": "https://models.dev/logos/kenari.svg",
-      "modelCount": 84,
+      "modelCount": 82,
       "name": "Kenari",
       "protocol": "openai",
       "responses": false
@@ -1391,7 +1391,7 @@
       "documentationUrl": "https://kilo.ai",
       "id": "kilo",
       "logo": "https://models.dev/logos/kilo.svg",
-      "modelCount": 469,
+      "modelCount": 473,
       "name": "Kilo Gateway",
       "protocol": "openai",
       "responses": false
@@ -1411,7 +1411,7 @@
       "documentationUrl": "https://www.kimi.com/code/docs/en/kimi-code/models.html",
       "id": "kimi-code-plan-cn",
       "logo": "https://models.dev/logos/kimi-code-plan-cn.svg",
-      "modelCount": 6,
+      "modelCount": 7,
       "name": "Kimi For Coding (kimi.com)",
       "protocol": "openai",
       "responses": false
@@ -1421,7 +1421,7 @@
       "documentationUrl": "https://www.kimi.com/code/docs/en/kimi-code/models.html",
       "id": "kimi-code-plan-global",
       "logo": "https://models.dev/logos/kimi-code-plan-global.svg",
-      "modelCount": 6,
+      "modelCount": 7,
       "name": "Kimi For Coding (kimi.ai)",
       "protocol": "openai",
       "responses": false
@@ -1521,7 +1521,7 @@
       "documentationUrl": "https://llmgateway.io/docs",
       "id": "llmgateway",
       "logo": "https://models.dev/logos/llmgateway.svg",
-      "modelCount": 233,
+      "modelCount": 235,
       "name": "DevPass (LLM Gateway)",
       "protocol": "openai",
       "responses": false
@@ -1531,7 +1531,7 @@
       "documentationUrl": "https://llmgateway.io/docs",
       "id": "llmgateway-providers",
       "logo": "https://models.dev/logos/llmgateway-providers.svg",
-      "modelCount": 545,
+      "modelCount": 567,
       "name": "LLM Gateway",
       "protocol": "openai",
       "responses": false
@@ -1661,7 +1661,7 @@
       "documentationUrl": "https://docs.merge.dev/merge-gateway",
       "id": "merge-gateway",
       "logo": "https://models.dev/logos/merge-gateway.svg",
-      "modelCount": 224,
+      "modelCount": 226,
       "name": "Merge Gateway",
       "responses": false
     },
@@ -1845,7 +1845,7 @@
       "documentationUrl": "https://docs.munito.ai/models",
       "id": "munito",
       "logo": "https://models.dev/logos/munito.svg",
-      "modelCount": 11,
+      "modelCount": 12,
       "name": "Munito AI",
       "protocol": "openai",
       "responses": false
@@ -1855,7 +1855,7 @@
       "documentationUrl": "https://docs.munito.ai/regions",
       "id": "munito-eu",
       "logo": "https://models.dev/logos/munito-eu.svg",
-      "modelCount": 11,
+      "modelCount": 12,
       "name": "Munito AI (EU)",
       "protocol": "openai",
       "responses": false
@@ -2059,7 +2059,7 @@
       "documentationUrl": "https://opencode.ai/v2/docs/console/models/",
       "id": "opencode",
       "logo": "https://models.dev/logos/opencode.svg",
-      "modelCount": 162,
+      "modelCount": 164,
       "name": "OpenCode",
       "protocol": "openai",
       "responses": false
@@ -2090,7 +2090,7 @@
       "documentationUrl": "https://openrouter.ai/models",
       "id": "openrouter",
       "logo": "https://models.dev/logos/openrouter.svg",
-      "modelCount": 376,
+      "modelCount": 383,
       "name": "OpenRouter",
       "protocol": "openai",
       "responses": false
@@ -2308,10 +2308,10 @@
       "responses": false
     },
     {
-      "documentationUrl": "https://www.npmjs.com/package/@qvac/ai-sdk-provider",
+      "documentationUrl": "https://docs.qvac.tether.io/cli/http-server/connection",
       "id": "qvac",
       "logo": "https://models.dev/logos/qvac.svg",
-      "modelCount": 8,
+      "modelCount": 18,
       "name": "QVAC",
       "responses": false
     },
@@ -2361,7 +2361,7 @@
       "documentationUrl": "https://requesty.ai/solution/llm-routing/models",
       "id": "requesty",
       "logo": "https://models.dev/logos/requesty.svg",
-      "modelCount": 210,
+      "modelCount": 213,
       "name": "Requesty",
       "protocol": "openai",
       "responses": false
@@ -2946,7 +2946,7 @@
       "documentationUrl": "https://trustedrouter.com/docs",
       "id": "trustedrouter",
       "logo": "https://models.dev/logos/trustedrouter.svg",
-      "modelCount": 246,
+      "modelCount": 248,
       "name": "TrustedRouter",
       "protocol": "openai",
       "responses": false
@@ -3055,7 +3055,7 @@
       "documentationUrl": "https://docs.venice.ai",
       "id": "venice",
       "logo": "https://models.dev/logos/venice.svg",
-      "modelCount": 135,
+      "modelCount": 137,
       "name": "Venice AI",
       "responses": false
     },
@@ -3063,7 +3063,7 @@
       "documentationUrl": "https://github.com/vercel/ai/tree/5eb85cc45a259553501f535b8ac79a77d0e79223/packages/gateway",
       "id": "vercel",
       "logo": "https://models.dev/logos/vercel.svg",
-      "modelCount": 424,
+      "modelCount": 428,
       "name": "Vercel AI Gateway",
       "responses": false
     },
@@ -3352,9 +3352,9 @@
     }
   ],
   "source": {
-    "catalogSha256": "e4b6afede44f2c45e78e03b99347cda565ca42323cee1b0d0671f5c1621e9715",
-    "generatedAt": "2026-12-21T10:39:25Z",
+    "catalogSha256": "aa7d1a9a678ee9bec67a237b5a6d10c748583737ad2f124ea546635b591e756b",
+    "generatedAt": "2026-12-22T10:17:27Z",
     "repository": "https://github.com/anomalyco/models.dev",
-    "revision": "7918c86376b10ac9e82b8b15380de9b455d27314"
+    "revision": "8290d39942e758910f0b13eb3336bbcb9cefeffb"
   }
 }
