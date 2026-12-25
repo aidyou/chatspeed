@@ -35,7 +35,7 @@
       "documentationUrl": "https://docs.abliteration.ai/models",
       "id": "abliteration-ai",
       "logo": "https://models.dev/logos/abliteration-ai.svg",
-      "modelCount": 5,
+      "modelCount": 6,
       "name": "abliteration.ai",
       "protocol": "openai",
       "responses": false
@@ -105,7 +105,7 @@
       "documentationUrl": "https://docs.aiand.com/",
       "id": "aiand",
       "logo": "https://models.dev/logos/aiand.svg",
-      "modelCount": 12,
+      "modelCount": 13,
       "name": "ai&",
       "protocol": "openai",
       "responses": false
@@ -124,7 +124,7 @@
       "documentationUrl": "https://docs.aihubmix.com",
       "id": "aihubmix",
       "logo": "https://models.dev/logos/aihubmix.svg",
-      "modelCount": 149,
+      "modelCount": 151,
       "name": "AIHubMix",
       "responses": false
     },
@@ -266,7 +266,7 @@
       "documentationUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html",
       "id": "amazon-bedrock",
       "logo": "https://models.dev/logos/amazon-bedrock.svg",
-      "modelCount": 227,
+      "modelCount": 228,
       "name": "Amazon Bedrock",
       "responses": true
     },
@@ -683,7 +683,7 @@
       "documentationUrl": "https://api.cortecs.ai/v1/models",
       "id": "cortecs",
       "logo": "https://models.dev/logos/cortecs.svg",
-      "modelCount": 114,
+      "modelCount": 115,
       "name": "Cortecs",
       "protocol": "openai",
       "responses": false
@@ -723,7 +723,7 @@
       "documentationUrl": "https://docs.databricks.com/aws/en/machine-learning/foundation-models/",
       "id": "databricks",
       "logo": "https://models.dev/logos/databricks.svg",
-      "modelCount": 69,
+      "modelCount": 70,
       "name": "Databricks",
       "protocol": "openai",
       "responses": false
@@ -732,7 +732,7 @@
       "documentationUrl": "https://deepinfra.com/models",
       "id": "deepinfra",
       "logo": "https://models.dev/logos/deepinfra.svg",
-      "modelCount": 79,
+      "modelCount": 81,
       "name": "Deep Infra",
       "responses": false
     },
@@ -842,7 +842,7 @@
       "documentationUrl": "https://engy.ai/pricing",
       "id": "engy",
       "logo": "https://models.dev/logos/engy.svg",
-      "modelCount": 13,
+      "modelCount": 14,
       "name": "engy",
       "protocol": "openai",
       "responses": false
@@ -903,7 +903,7 @@
       "documentationUrl": "https://fireworks.ai/docs/",
       "id": "fireworks-ai",
       "logo": "https://models.dev/logos/fireworks-ai.svg",
-      "modelCount": 73,
+      "modelCount": 74,
       "name": "Fireworks AI",
       "protocol": "openai",
       "responses": false
@@ -943,7 +943,7 @@
       "documentationUrl": "https://friendli.ai/docs/guides/serverless_endpoints/introduction",
       "id": "friendli",
       "logo": "https://models.dev/logos/friendli.svg",
-      "modelCount": 6,
+      "modelCount": 5,
       "name": "Friendli",
       "protocol": "openai",
       "responses": false
@@ -1049,7 +1049,7 @@
       "documentationUrl": "https://docs.greenpt.ai",
       "id": "greenpt",
       "logo": "https://models.dev/logos/greenpt.svg",
-      "modelCount": 48,
+      "modelCount": 49,
       "name": "GreenPT",
       "protocol": "openai",
       "responses": false
@@ -1141,7 +1141,7 @@
       "documentationUrl": "https://huggingface.co/docs/inference-providers",
       "id": "huggingface",
       "logo": "https://models.dev/logos/huggingface.svg",
-      "modelCount": 114,
+      "modelCount": 115,
       "name": "Hugging Face",
       "protocol": "huggingface",
       "responses": false
@@ -1391,7 +1391,7 @@
       "documentationUrl": "https://kilo.ai",
       "id": "kilo",
       "logo": "https://models.dev/logos/kilo.svg",
-      "modelCount": 475,
+      "modelCount": 474,
       "name": "Kilo Gateway",
       "protocol": "openai",
       "responses": false
@@ -1521,7 +1521,7 @@
       "documentationUrl": "https://llmgateway.io/docs",
       "id": "llmgateway",
       "logo": "https://models.dev/logos/llmgateway.svg",
-      "modelCount": 240,
+      "modelCount": 241,
       "name": "DevPass (LLM Gateway)",
       "protocol": "openai",
       "responses": false
@@ -1531,7 +1531,7 @@
       "documentationUrl": "https://llmgateway.io/docs",
       "id": "llmgateway-providers",
       "logo": "https://models.dev/logos/llmgateway-providers.svg",
-      "modelCount": 574,
+      "modelCount": 577,
       "name": "LLM Gateway",
       "protocol": "openai",
       "responses": false
@@ -1835,7 +1835,7 @@
       "documentationUrl": "https://docs.morphllm.com/introduction",
       "id": "morph",
       "logo": "https://models.dev/logos/morph.svg",
-      "modelCount": 15,
+      "modelCount": 16,
       "name": "Morph",
       "protocol": "openai",
       "responses": false
@@ -1875,7 +1875,7 @@
       "documentationUrl": "https://docs.nano-gpt.com",
       "id": "nano-gpt",
       "logo": "https://models.dev/logos/nano-gpt.svg",
-      "modelCount": 591,
+      "modelCount": 592,
       "name": "NanoGPT",
       "protocol": "openai",
       "responses": false
@@ -2016,7 +2016,7 @@
       "documentationUrl": "https://ofox.ai/docs",
       "id": "ofox",
       "logo": "https://models.dev/logos/ofox.svg",
-      "modelCount": 106,
+      "modelCount": 107,
       "name": "Ofox",
       "protocol": "openai",
       "responses": false
@@ -2059,7 +2059,7 @@
       "documentationUrl": "https://opencode.ai/v2/docs/console/models/",
       "id": "opencode",
       "logo": "https://models.dev/logos/opencode.svg",
-      "modelCount": 164,
+      "modelCount": 166,
       "name": "OpenCode",
       "protocol": "openai",
       "responses": false
@@ -2090,7 +2090,7 @@
       "documentationUrl": "https://openrouter.ai/models",
       "id": "openrouter",
       "logo": "https://models.dev/logos/openrouter.svg",
-      "modelCount": 382,
+      "modelCount": 381,
       "name": "OpenRouter",
       "protocol": "openai",
       "responses": false
@@ -2632,7 +2632,7 @@
       "documentationUrl": "https://platform.stepfun.ai/docs/en/overview/concept",
       "id": "stepfun-ai",
       "logo": "https://models.dev/logos/stepfun-ai.svg",
-      "modelCount": 10,
+      "modelCount": 11,
       "name": "StepFun (Global)",
       "protocol": "openai",
       "responses": false
@@ -2642,7 +2642,7 @@
       "documentationUrl": "https://platform.stepfun.ai/docs/en/step-plan/integrations/reasoning-api",
       "id": "stepfun-ai-step-plan",
       "logo": "https://models.dev/logos/stepfun-ai-step-plan.svg",
-      "modelCount": 4,
+      "modelCount": 5,
       "name": "StepFun Step Plan (Global)",
       "protocol": "openai",
       "responses": false
@@ -2896,7 +2896,7 @@
       "documentationUrl": "https://tokenharbor.ai/docs",
       "id": "tokenharbor",
       "logo": "https://models.dev/logos/tokenharbor.svg",
-      "modelCount": 93,
+      "modelCount": 98,
       "name": "Token Harbor",
       "protocol": "openai",
       "responses": false
@@ -2946,7 +2946,7 @@
       "documentationUrl": "https://trustedrouter.com/docs",
       "id": "trustedrouter",
       "logo": "https://models.dev/logos/trustedrouter.svg",
-      "modelCount": 242,
+      "modelCount": 243,
       "name": "TrustedRouter",
       "protocol": "openai",
       "responses": false
@@ -3063,7 +3063,7 @@
       "documentationUrl": "https://github.com/vercel/ai/tree/5eb85cc45a259553501f535b8ac79a77d0e79223/packages/gateway",
       "id": "vercel",
       "logo": "https://models.dev/logos/vercel.svg",
-      "modelCount": 432,
+      "modelCount": 430,
       "name": "Vercel AI Gateway",
       "responses": false
     },
@@ -3134,7 +3134,7 @@
       "documentationUrl": "https://docs.wafer.ai/serverless/models",
       "id": "wafer.ai",
       "logo": "https://models.dev/logos/wafer.ai.svg",
-      "modelCount": 14,
+      "modelCount": 16,
       "name": "Wafer",
       "protocol": "openai",
       "responses": false
@@ -3352,9 +3352,9 @@
     }
   ],
   "source": {
-    "catalogSha256": "df00df5ce45b25e20cf3efbe47cb6d2d635607afb785c18afad8e620bee13a06",
-    "generatedAt": "2026-12-24T10:26:41Z",
+    "catalogSha256": "9c81380a9d17ad9ac453ff96467fd780d8bd926363c2bdb08058a9453d41ce98",
+    "generatedAt": "2026-12-25T10:37:56Z",
     "repository": "https://github.com/anomalyco/models.dev",
-    "revision": "70a74a11cbfa471d42056d5490c05d0af03b55e9"
+    "revision": "d725998cca8cc05d35d4681e02c37ca1e0a224a3"
   }
 }
