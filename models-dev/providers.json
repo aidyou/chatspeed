@@ -194,7 +194,7 @@
       "documentationUrl": "https://www.alibabacloud.com/help/en/model-studio/models",
       "id": "alibaba",
       "logo": "https://models.dev/logos/alibaba.svg",
-      "modelCount": 51,
+      "modelCount": 53,
       "name": "Alibaba",
       "protocol": "openai",
       "responses": false
@@ -505,7 +505,7 @@
       "documentationUrl": "https://docs.byteplus.com/en/docs/ModelArk/1529329",
       "id": "byteplus",
       "logo": "https://models.dev/logos/byteplus.svg",
-      "modelCount": 14,
+      "modelCount": 17,
       "name": "BytePlus ModelArk",
       "protocol": "openai",
       "responses": false
@@ -563,7 +563,7 @@
       "documentationUrl": "https://llm.chutes.ai/v1/models",
       "id": "chutes",
       "logo": "https://models.dev/logos/chutes.svg",
-      "modelCount": 25,
+      "modelCount": 34,
       "name": "Chutes",
       "protocol": "openai",
       "responses": false
@@ -693,7 +693,7 @@
       "documentationUrl": "https://www.crossmodel.ai/docs",
       "id": "crossmodel",
       "logo": "https://models.dev/logos/crossmodel.svg",
-      "modelCount": 60,
+      "modelCount": 59,
       "name": "CrossModel",
       "protocol": "openai",
       "responses": false
@@ -732,7 +732,7 @@
       "documentationUrl": "https://deepinfra.com/models",
       "id": "deepinfra",
       "logo": "https://models.dev/logos/deepinfra.svg",
-      "modelCount": 81,
+      "modelCount": 80,
       "name": "Deep Infra",
       "responses": false
     },
@@ -872,7 +872,7 @@
       "documentationUrl": "https://ezkielyna.store/models",
       "id": "ezkielyna",
       "logo": "https://models.dev/logos/ezkielyna.svg",
-      "modelCount": 12,
+      "modelCount": 16,
       "name": "Ezkielyna",
       "protocol": "openai",
       "responses": false
@@ -903,7 +903,7 @@
       "documentationUrl": "https://fireworks.ai/docs/",
       "id": "fireworks-ai",
       "logo": "https://models.dev/logos/fireworks-ai.svg",
-      "modelCount": 74,
+      "modelCount": 75,
       "name": "Fireworks AI",
       "protocol": "openai",
       "responses": false
@@ -913,7 +913,7 @@
       "documentationUrl": "https://docs.fortytwo.network/docs/models",
       "id": "fortytwo",
       "logo": "https://models.dev/logos/fortytwo.svg",
-      "modelCount": 2,
+      "modelCount": 4,
       "name": "Fortytwo",
       "protocol": "openai",
       "responses": false
@@ -1141,7 +1141,7 @@
       "documentationUrl": "https://huggingface.co/docs/inference-providers",
       "id": "huggingface",
       "logo": "https://models.dev/logos/huggingface.svg",
-      "modelCount": 115,
+      "modelCount": 112,
       "name": "Hugging Face",
       "protocol": "huggingface",
       "responses": false
@@ -1211,7 +1211,7 @@
       "documentationUrl": "https://infer.flow7.org/opencode",
       "id": "infer",
       "logo": "https://models.dev/logos/infer.svg",
-      "modelCount": 29,
+      "modelCount": 30,
       "name": "Infer by Flow7",
       "protocol": "openai",
       "responses": true
@@ -1381,7 +1381,7 @@
       "documentationUrl": "https://kenari.id/docs",
       "id": "kenari",
       "logo": "https://models.dev/logos/kenari.svg",
-      "modelCount": 83,
+      "modelCount": 85,
       "name": "Kenari",
       "protocol": "openai",
       "responses": false
@@ -1391,7 +1391,7 @@
       "documentationUrl": "https://kilo.ai",
       "id": "kilo",
       "logo": "https://models.dev/logos/kilo.svg",
-      "modelCount": 474,
+      "modelCount": 476,
       "name": "Kilo Gateway",
       "protocol": "openai",
       "responses": false
@@ -1531,7 +1531,7 @@
       "documentationUrl": "https://llmgateway.io/docs",
       "id": "llmgateway-providers",
       "logo": "https://models.dev/logos/llmgateway-providers.svg",
-      "modelCount": 577,
+      "modelCount": 581,
       "name": "LLM Gateway",
       "protocol": "openai",
       "responses": false
@@ -1875,7 +1875,7 @@
       "documentationUrl": "https://docs.nano-gpt.com",
       "id": "nano-gpt",
       "logo": "https://models.dev/logos/nano-gpt.svg",
-      "modelCount": 592,
+      "modelCount": 596,
       "name": "NanoGPT",
       "protocol": "openai",
       "responses": false
@@ -1986,7 +1986,7 @@
       "documentationUrl": "https://oathbreaker.ai/docs",
       "id": "oathbreaker",
       "logo": "https://models.dev/logos/oathbreaker.svg",
-      "modelCount": 7,
+      "modelCount": 8,
       "name": "Oathbreaker AI",
       "protocol": "openai",
       "responses": false
@@ -2090,7 +2090,7 @@
       "documentationUrl": "https://openrouter.ai/models",
       "id": "openrouter",
       "logo": "https://models.dev/logos/openrouter.svg",
-      "modelCount": 381,
+      "modelCount": 383,
       "name": "OpenRouter",
       "protocol": "openai",
       "responses": false
@@ -3055,7 +3055,7 @@
       "documentationUrl": "https://docs.venice.ai",
       "id": "venice",
       "logo": "https://models.dev/logos/venice.svg",
-      "modelCount": 138,
+      "modelCount": 139,
       "name": "Venice AI",
       "responses": false
     },
@@ -3063,7 +3063,7 @@
       "documentationUrl": "https://github.com/vercel/ai/tree/5eb85cc45a259553501f535b8ac79a77d0e79223/packages/gateway",
       "id": "vercel",
       "logo": "https://models.dev/logos/vercel.svg",
-      "modelCount": 430,
+      "modelCount": 431,
       "name": "Vercel AI Gateway",
       "responses": false
     },
@@ -3352,9 +3352,9 @@
     }
   ],
   "source": {
-    "catalogSha256": "9c81380a9d17ad9ac453ff96467fd780d8bd926363c2bdb08058a9453d41ce98",
-    "generatedAt": "2026-12-25T10:37:56Z",
+    "catalogSha256": "4aecc73347dd6d5d391f3b87ff73c354c6ad8a21e76addf3d0595335ea43a6ce",
+    "generatedAt": "2026-12-26T10:04:08Z",
     "repository": "https://github.com/anomalyco/models.dev",
-    "revision": "d725998cca8cc05d35d4681e02c37ca1e0a224a3"
+    "revision": "032735927ed9a60280fca09a37d4671b66cbcf4f"
   }
 }
