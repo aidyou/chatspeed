@@ -563,7 +563,7 @@
       "documentationUrl": "https://llm.chutes.ai/v1/models",
       "id": "chutes",
       "logo": "https://models.dev/logos/chutes.svg",
-      "modelCount": 34,
+      "modelCount": 41,
       "name": "Chutes",
       "protocol": "openai",
       "responses": false
@@ -732,7 +732,7 @@
       "documentationUrl": "https://deepinfra.com/models",
       "id": "deepinfra",
       "logo": "https://models.dev/logos/deepinfra.svg",
-      "modelCount": 80,
+      "modelCount": 81,
       "name": "Deep Infra",
       "responses": false
     },
@@ -1391,7 +1391,7 @@
       "documentationUrl": "https://kilo.ai",
       "id": "kilo",
       "logo": "https://models.dev/logos/kilo.svg",
-      "modelCount": 476,
+      "modelCount": 481,
       "name": "Kilo Gateway",
       "protocol": "openai",
       "responses": false
@@ -1601,7 +1601,7 @@
       "documentationUrl": "https://docs.lyceum.technology/docs/inference/serverless",
       "id": "lyceum",
       "logo": "https://models.dev/logos/lyceum.svg",
-      "modelCount": 11,
+      "modelCount": 12,
       "name": "Lyceum",
       "protocol": "openai",
       "responses": false
@@ -1784,7 +1784,7 @@
       "documentationUrl": "https://modelscope.cn/docs/model-service/API-Inference/intro",
       "id": "modelscope",
       "logo": "https://models.dev/logos/modelscope.svg",
-      "modelCount": 11,
+      "modelCount": 5,
       "name": "ModelScope",
       "protocol": "openai",
       "responses": false
@@ -1875,7 +1875,7 @@
       "documentationUrl": "https://docs.nano-gpt.com",
       "id": "nano-gpt",
       "logo": "https://models.dev/logos/nano-gpt.svg",
-      "modelCount": 596,
+      "modelCount": 605,
       "name": "NanoGPT",
       "protocol": "openai",
       "responses": false
@@ -2090,7 +2090,7 @@
       "documentationUrl": "https://openrouter.ai/models",
       "id": "openrouter",
       "logo": "https://models.dev/logos/openrouter.svg",
-      "modelCount": 383,
+      "modelCount": 388,
       "name": "OpenRouter",
       "protocol": "openai",
       "responses": false
@@ -2110,7 +2110,7 @@
       "documentationUrl": "https://docs.orcarouter.ai",
       "id": "orcarouter",
       "logo": "https://models.dev/logos/orcarouter.svg",
-      "modelCount": 143,
+      "modelCount": 144,
       "name": "OrcaRouter",
       "protocol": "openai",
       "responses": false
@@ -2946,7 +2946,7 @@
       "documentationUrl": "https://trustedrouter.com/docs",
       "id": "trustedrouter",
       "logo": "https://models.dev/logos/trustedrouter.svg",
-      "modelCount": 243,
+      "modelCount": 246,
       "name": "TrustedRouter",
       "protocol": "openai",
       "responses": false
@@ -2966,7 +2966,7 @@
       "documentationUrl": "https://app.umans.ai/offers/code/docs/orgs",
       "id": "umans-ai",
       "logo": "https://models.dev/logos/umans-ai.svg",
-      "modelCount": 10,
+      "modelCount": 11,
       "name": "Umans AI",
       "protocol": "openai",
       "responses": false
@@ -2976,7 +2976,7 @@
       "documentationUrl": "https://app.umans.ai/offers/code/docs",
       "id": "umans-ai-coding-plan",
       "logo": "https://models.dev/logos/umans-ai-coding-plan.svg",
-      "modelCount": 11,
+      "modelCount": 12,
       "name": "Umans AI Coding Plan",
       "protocol": "openai",
       "responses": false
@@ -3063,7 +3063,7 @@
       "documentationUrl": "https://github.com/vercel/ai/tree/5eb85cc45a259553501f535b8ac79a77d0e79223/packages/gateway",
       "id": "vercel",
       "logo": "https://models.dev/logos/vercel.svg",
-      "modelCount": 431,
+      "modelCount": 430,
       "name": "Vercel AI Gateway",
       "responses": false
     },
@@ -3352,9 +3352,9 @@
     }
   ],
   "source": {
-    "catalogSha256": "4aecc73347dd6d5d391f3b87ff73c354c6ad8a21e76addf3d0595335ea43a6ce",
-    "generatedAt": "2026-12-26T10:04:08Z",
+    "catalogSha256": "d40ba1e23571b35a25b6bc96004ca6325257978c7bed628fdd3a4dfbc133d199",
+    "generatedAt": "2026-12-27T10:20:17Z",
     "repository": "https://github.com/anomalyco/models.dev",
-    "revision": "032735927ed9a60280fca09a37d4671b66cbcf4f"
+    "revision": "df6a5cb22de182bb2b4d420d2088ff751c9da158"
   }
 }
