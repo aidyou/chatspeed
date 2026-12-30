@@ -115,7 +115,7 @@
       "documentationUrl": "https://aigrow.gg/ai-api/guide",
       "id": "aigrow",
       "logo": "https://models.dev/logos/aigrow.svg",
-      "modelCount": 19,
+      "modelCount": 27,
       "name": "AIGROW",
       "protocol": "openai",
       "responses": false
@@ -124,7 +124,7 @@
       "documentationUrl": "https://docs.aihubmix.com",
       "id": "aihubmix",
       "logo": "https://models.dev/logos/aihubmix.svg",
-      "modelCount": 156,
+      "modelCount": 158,
       "name": "AIHubMix",
       "responses": false
     },
@@ -563,7 +563,7 @@
       "documentationUrl": "https://llm.chutes.ai/v1/models",
       "id": "chutes",
       "logo": "https://models.dev/logos/chutes.svg",
-      "modelCount": 41,
+      "modelCount": 42,
       "name": "Chutes",
       "protocol": "openai",
       "responses": false
@@ -822,7 +822,7 @@
       "documentationUrl": "https://docs.edenai.co",
       "id": "edenai",
       "logo": "https://models.dev/logos/edenai.svg",
-      "modelCount": 274,
+      "modelCount": 258,
       "name": "Eden AI",
       "protocol": "openai",
       "responses": false
@@ -903,7 +903,7 @@
       "documentationUrl": "https://fireworks.ai/docs/",
       "id": "fireworks-ai",
       "logo": "https://models.dev/logos/fireworks-ai.svg",
-      "modelCount": 76,
+      "modelCount": 77,
       "name": "Fireworks AI",
       "protocol": "openai",
       "responses": false
@@ -974,7 +974,7 @@
       "documentationUrl": "https://docs.github.com/en/copilot",
       "id": "github-copilot",
       "logo": "https://models.dev/logos/github-copilot.svg",
-      "modelCount": 32,
+      "modelCount": 31,
       "name": "GitHub Copilot",
       "protocol": "openai",
       "responses": false
@@ -1080,7 +1080,7 @@
       "documentationUrl": "https://docs.hetzner.com/ai/inference-api/overview",
       "id": "hetzner",
       "logo": "https://models.dev/logos/hetzner.svg",
-      "modelCount": 4,
+      "modelCount": 5,
       "name": "Hetzner",
       "protocol": "openai",
       "responses": false
@@ -1211,7 +1211,7 @@
       "documentationUrl": "https://infer.flow7.org/opencode",
       "id": "infer",
       "logo": "https://models.dev/logos/infer.svg",
-      "modelCount": 30,
+      "modelCount": 31,
       "name": "Infer by Flow7",
       "protocol": "openai",
       "responses": true
@@ -1381,7 +1381,7 @@
       "documentationUrl": "https://kenari.id/docs",
       "id": "kenari",
       "logo": "https://models.dev/logos/kenari.svg",
-      "modelCount": 86,
+      "modelCount": 87,
       "name": "Kenari",
       "protocol": "openai",
       "responses": false
@@ -1521,7 +1521,7 @@
       "documentationUrl": "https://llmgateway.io/docs",
       "id": "llmgateway",
       "logo": "https://models.dev/logos/llmgateway.svg",
-      "modelCount": 243,
+      "modelCount": 245,
       "name": "DevPass (LLM Gateway)",
       "protocol": "openai",
       "responses": false
@@ -1885,7 +1885,7 @@
       "documentationUrl": "https://docs.near.ai/",
       "id": "nearai",
       "logo": "https://models.dev/logos/nearai.svg",
-      "modelCount": 61,
+      "modelCount": 60,
       "name": "NEAR AI Cloud",
       "protocol": "openai",
       "responses": false
@@ -1895,7 +1895,7 @@
       "documentationUrl": "https://docs.tokenfactory.nebius.com/",
       "id": "nebius",
       "logo": "https://models.dev/logos/nebius.svg",
-      "modelCount": 25,
+      "modelCount": 26,
       "name": "Nebius Token Factory",
       "protocol": "openai",
       "responses": false
@@ -1986,7 +1986,7 @@
       "documentationUrl": "https://oathbreaker.ai/docs",
       "id": "oathbreaker",
       "logo": "https://models.dev/logos/oathbreaker.svg",
-      "modelCount": 8,
+      "modelCount": 9,
       "name": "Oathbreaker AI",
       "protocol": "openai",
       "responses": false
@@ -2016,7 +2016,7 @@
       "documentationUrl": "https://ofox.ai/docs",
       "id": "ofox",
       "logo": "https://models.dev/logos/ofox.svg",
-      "modelCount": 109,
+      "modelCount": 112,
       "name": "Ofox",
       "protocol": "openai",
       "responses": false
@@ -2361,7 +2361,7 @@
       "documentationUrl": "https://requesty.ai/solution/llm-routing/models",
       "id": "requesty",
       "logo": "https://models.dev/logos/requesty.svg",
-      "modelCount": 213,
+      "modelCount": 214,
       "name": "Requesty",
       "protocol": "openai",
       "responses": false
@@ -2795,7 +2795,7 @@
       "documentationUrl": "https://cloud.tencent.com/document/product/1823/130050",
       "id": "tencent-tokenhub",
       "logo": "https://models.dev/logos/tencent-tokenhub.svg",
-      "modelCount": 34,
+      "modelCount": 35,
       "name": "Tencent TokenHub",
       "protocol": "openai",
       "responses": false
@@ -2896,7 +2896,7 @@
       "documentationUrl": "https://tokenharbor.ai/docs",
       "id": "tokenharbor",
       "logo": "https://models.dev/logos/tokenharbor.svg",
-      "modelCount": 98,
+      "modelCount": 101,
       "name": "Token Harbor",
       "protocol": "openai",
       "responses": false
@@ -2946,7 +2946,7 @@
       "documentationUrl": "https://trustedrouter.com/docs",
       "id": "trustedrouter",
       "logo": "https://models.dev/logos/trustedrouter.svg",
-      "modelCount": 246,
+      "modelCount": 245,
       "name": "TrustedRouter",
       "protocol": "openai",
       "responses": false
@@ -2966,7 +2966,7 @@
       "documentationUrl": "https://app.umans.ai/offers/code/docs/orgs",
       "id": "umans-ai",
       "logo": "https://models.dev/logos/umans-ai.svg",
-      "modelCount": 11,
+      "modelCount": 9,
       "name": "Umans AI",
       "protocol": "openai",
       "responses": false
@@ -2976,7 +2976,7 @@
       "documentationUrl": "https://app.umans.ai/offers/code/docs",
       "id": "umans-ai-coding-plan",
       "logo": "https://models.dev/logos/umans-ai-coding-plan.svg",
-      "modelCount": 12,
+      "modelCount": 9,
       "name": "Umans AI Coding Plan",
       "protocol": "openai",
       "responses": false
@@ -3104,7 +3104,7 @@
       "documentationUrl": "https://www.volcengine.com/docs/82379/1330310",
       "id": "volcengine",
       "logo": "https://models.dev/logos/volcengine.svg",
-      "modelCount": 24,
+      "modelCount": 25,
       "name": "Volcengine Ark",
       "protocol": "openai",
       "responses": false
@@ -3124,7 +3124,7 @@
       "documentationUrl": "https://api.vultrinference.com/",
       "id": "vultr",
       "logo": "https://models.dev/logos/vultr.svg",
-      "modelCount": 9,
+      "modelCount": 10,
       "name": "Vultr",
       "protocol": "openai",
       "responses": false
@@ -3352,9 +3352,9 @@
     }
   ],
   "source": {
-    "catalogSha256": "8cf335e0141fd301c3f8e04eb68c797fcd5d9cb77d28c2df017e958e9c99f2d3",
-    "generatedAt": "2026-12-29T11:01:52Z",
+    "catalogSha256": "f9d81a01fed23d4e5c5c65ccdca43dc93807f34430ce812b99f85e122e9cfc85",
+    "generatedAt": "2026-12-30T10:48:20Z",
     "repository": "https://github.com/anomalyco/models.dev",
-    "revision": "f486d5ad0c3f9517624b90581d8a234dac31b086"
+    "revision": "71fa4f5d8906626cac92fbb401ec77b0e0002043"
   }
 }
