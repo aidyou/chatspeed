@@ -732,7 +732,7 @@
       "documentationUrl": "https://deepinfra.com/models",
       "id": "deepinfra",
       "logo": "https://models.dev/logos/deepinfra.svg",
-      "modelCount": 81,
+      "modelCount": 82,
       "name": "Deep Infra",
       "responses": false
     },
@@ -822,7 +822,7 @@
       "documentationUrl": "https://docs.edenai.co",
       "id": "edenai",
       "logo": "https://models.dev/logos/edenai.svg",
-      "modelCount": 258,
+      "modelCount": 249,
       "name": "Eden AI",
       "protocol": "openai",
       "responses": false
@@ -832,7 +832,7 @@
       "documentationUrl": "https://docs.empiriolabs.ai",
       "id": "empiriolabs",
       "logo": "https://models.dev/logos/empiriolabs.svg",
-      "modelCount": 83,
+      "modelCount": 82,
       "name": "EmpirioLabs AI",
       "protocol": "openai",
       "responses": false
@@ -903,7 +903,7 @@
       "documentationUrl": "https://fireworks.ai/docs/",
       "id": "fireworks-ai",
       "logo": "https://models.dev/logos/fireworks-ai.svg",
-      "modelCount": 77,
+      "modelCount": 80,
       "name": "Fireworks AI",
       "protocol": "openai",
       "responses": false
@@ -1381,7 +1381,7 @@
       "documentationUrl": "https://kenari.id/docs",
       "id": "kenari",
       "logo": "https://models.dev/logos/kenari.svg",
-      "modelCount": 87,
+      "modelCount": 88,
       "name": "Kenari",
       "protocol": "openai",
       "responses": false
@@ -1521,7 +1521,7 @@
       "documentationUrl": "https://llmgateway.io/docs",
       "id": "llmgateway",
       "logo": "https://models.dev/logos/llmgateway.svg",
-      "modelCount": 245,
+      "modelCount": 246,
       "name": "DevPass (LLM Gateway)",
       "protocol": "openai",
       "responses": false
@@ -1531,7 +1531,7 @@
       "documentationUrl": "https://llmgateway.io/docs",
       "id": "llmgateway-providers",
       "logo": "https://models.dev/logos/llmgateway-providers.svg",
-      "modelCount": 588,
+      "modelCount": 589,
       "name": "LLM Gateway",
       "protocol": "openai",
       "responses": false
@@ -1641,7 +1641,7 @@
       "documentationUrl": "https://melious.ai/docs/reference/models",
       "id": "melious",
       "logo": "https://models.dev/logos/melious.svg",
-      "modelCount": 10,
+      "modelCount": 11,
       "name": "Melious",
       "protocol": "openai",
       "responses": false
@@ -1875,7 +1875,7 @@
       "documentationUrl": "https://docs.nano-gpt.com",
       "id": "nano-gpt",
       "logo": "https://models.dev/logos/nano-gpt.svg",
-      "modelCount": 605,
+      "modelCount": 614,
       "name": "NanoGPT",
       "protocol": "openai",
       "responses": false
@@ -1905,7 +1905,7 @@
       "documentationUrl": "https://neon.com/docs",
       "id": "neon",
       "logo": "https://models.dev/logos/neon.svg",
-      "modelCount": 57,
+      "modelCount": 52,
       "name": "Neon",
       "protocol": "openai",
       "responses": true
@@ -1925,7 +1925,7 @@
       "documentationUrl": "https://portal.neuralwatt.com/docs",
       "id": "neuralwatt",
       "logo": "https://models.dev/logos/neuralwatt.svg",
-      "modelCount": 23,
+      "modelCount": 27,
       "name": "Neuralwatt",
       "protocol": "openai",
       "responses": false
@@ -1986,7 +1986,7 @@
       "documentationUrl": "https://oathbreaker.ai/docs",
       "id": "oathbreaker",
       "logo": "https://models.dev/logos/oathbreaker.svg",
-      "modelCount": 9,
+      "modelCount": 10,
       "name": "Oathbreaker AI",
       "protocol": "openai",
       "responses": false
@@ -2059,7 +2059,7 @@
       "documentationUrl": "https://opencode.ai/v2/docs/console/models/",
       "id": "opencode",
       "logo": "https://models.dev/logos/opencode.svg",
-      "modelCount": 166,
+      "modelCount": 167,
       "name": "OpenCode",
       "protocol": "openai",
       "responses": false
@@ -2262,7 +2262,7 @@
       "documentationUrl": "https://docs.primeintellect.ai/inference/overview",
       "id": "prime",
       "logo": "https://models.dev/logos/prime.svg",
-      "modelCount": 77,
+      "modelCount": 78,
       "name": "Prime Inference",
       "protocol": "openai",
       "responses": false
@@ -2361,7 +2361,7 @@
       "documentationUrl": "https://requesty.ai/solution/llm-routing/models",
       "id": "requesty",
       "logo": "https://models.dev/logos/requesty.svg",
-      "modelCount": 214,
+      "modelCount": 242,
       "name": "Requesty",
       "protocol": "openai",
       "responses": false
@@ -2946,7 +2946,7 @@
       "documentationUrl": "https://trustedrouter.com/docs",
       "id": "trustedrouter",
       "logo": "https://models.dev/logos/trustedrouter.svg",
-      "modelCount": 245,
+      "modelCount": 244,
       "name": "TrustedRouter",
       "protocol": "openai",
       "responses": false
@@ -3063,7 +3063,7 @@
       "documentationUrl": "https://github.com/vercel/ai/tree/5eb85cc45a259553501f535b8ac79a77d0e79223/packages/gateway",
       "id": "vercel",
       "logo": "https://models.dev/logos/vercel.svg",
-      "modelCount": 429,
+      "modelCount": 427,
       "name": "Vercel AI Gateway",
       "responses": false
     },
@@ -3072,7 +3072,7 @@
       "documentationUrl": "https://docs.verda.com/inference/quickstart/",
       "id": "verda",
       "logo": "https://models.dev/logos/verda.svg",
-      "modelCount": 4,
+      "modelCount": 5,
       "name": "Verda",
       "protocol": "openai",
       "responses": false
@@ -3352,9 +3352,9 @@
     }
   ],
   "source": {
-    "catalogSha256": "f9d81a01fed23d4e5c5c65ccdca43dc93807f34430ce812b99f85e122e9cfc85",
-    "generatedAt": "2026-12-30T10:48:20Z",
+    "catalogSha256": "de4c2e6434669db7c5719213c21911ebb4d93b376ca35f87b16acb6aeba8a953",
+    "generatedAt": "2026-12-31T10:59:35Z",
     "repository": "https://github.com/anomalyco/models.dev",
-    "revision": "71fa4f5d8906626cac92fbb401ec77b0e0002043"
+    "revision": "fea4a0fa589797c71f59ba80bf27c606273eae91"
   }
 }
