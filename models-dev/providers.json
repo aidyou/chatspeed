@@ -266,7 +266,7 @@
       "documentationUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html",
       "id": "amazon-bedrock",
       "logo": "https://models.dev/logos/amazon-bedrock.svg",
-      "modelCount": 228,
+      "modelCount": 230,
       "name": "Amazon Bedrock",
       "responses": true
     },
@@ -336,7 +336,7 @@
       "documentationUrl": "https://apiko.app/docs/introduction",
       "id": "apiko",
       "logo": "https://models.dev/logos/apiko.svg",
-      "modelCount": 3,
+      "modelCount": 13,
       "name": "APIKO",
       "protocol": "openai",
       "responses": false
@@ -673,7 +673,7 @@
       "documentationUrl": "https://www.coralbricks.ai/docs",
       "id": "coralbricks",
       "logo": "https://models.dev/logos/coralbricks.svg",
-      "modelCount": 4,
+      "modelCount": 14,
       "name": "CoralBricks",
       "protocol": "openai",
       "responses": false
@@ -683,7 +683,7 @@
       "documentationUrl": "https://api.cortecs.ai/v1/models",
       "id": "cortecs",
       "logo": "https://models.dev/logos/cortecs.svg",
-      "modelCount": 115,
+      "modelCount": 116,
       "name": "Cortecs",
       "protocol": "openai",
       "responses": false
@@ -822,7 +822,7 @@
       "documentationUrl": "https://docs.edenai.co",
       "id": "edenai",
       "logo": "https://models.dev/logos/edenai.svg",
-      "modelCount": 249,
+      "modelCount": 242,
       "name": "Eden AI",
       "protocol": "openai",
       "responses": false
@@ -903,7 +903,7 @@
       "documentationUrl": "https://fireworks.ai/docs/",
       "id": "fireworks-ai",
       "logo": "https://models.dev/logos/fireworks-ai.svg",
-      "modelCount": 80,
+      "modelCount": 84,
       "name": "Fireworks AI",
       "protocol": "openai",
       "responses": false
@@ -1221,7 +1221,7 @@
       "documentationUrl": "https://inferall.ai/docs",
       "id": "inferall",
       "logo": "https://models.dev/logos/inferall.svg",
-      "modelCount": 3,
+      "modelCount": 9,
       "name": "InferAll",
       "protocol": "openai",
       "responses": false
@@ -1531,7 +1531,7 @@
       "documentationUrl": "https://llmgateway.io/docs",
       "id": "llmgateway-providers",
       "logo": "https://models.dev/logos/llmgateway-providers.svg",
-      "modelCount": 589,
+      "modelCount": 592,
       "name": "LLM Gateway",
       "protocol": "openai",
       "responses": false
@@ -1794,7 +1794,7 @@
       "documentationUrl": "https://docs.modular.com/models",
       "id": "modular",
       "logo": "https://models.dev/logos/modular.svg",
-      "modelCount": 8,
+      "modelCount": 9,
       "name": "Modular",
       "protocol": "openai",
       "responses": false
@@ -1815,7 +1815,7 @@
       "documentationUrl": "https://platform.kimi.ai/docs/api/chat",
       "id": "moonshotai",
       "logo": "https://models.dev/logos/moonshotai.svg",
-      "modelCount": 7,
+      "modelCount": 4,
       "name": "Moonshot AI",
       "protocol": "openai",
       "responses": false
@@ -1875,7 +1875,7 @@
       "documentationUrl": "https://docs.nano-gpt.com",
       "id": "nano-gpt",
       "logo": "https://models.dev/logos/nano-gpt.svg",
-      "modelCount": 614,
+      "modelCount": 611,
       "name": "NanoGPT",
       "protocol": "openai",
       "responses": false
@@ -1895,7 +1895,7 @@
       "documentationUrl": "https://docs.tokenfactory.nebius.com/",
       "id": "nebius",
       "logo": "https://models.dev/logos/nebius.svg",
-      "modelCount": 26,
+      "modelCount": 28,
       "name": "Nebius Token Factory",
       "protocol": "openai",
       "responses": false
@@ -2038,7 +2038,7 @@
       "documentationUrl": "https://docs.ollama.com/cloud",
       "id": "ollama-cloud",
       "logo": "https://models.dev/logos/ollama-cloud.svg",
-      "modelCount": 32,
+      "modelCount": 33,
       "name": "Ollama Cloud",
       "protocol": "openai",
       "responses": false
@@ -2090,7 +2090,7 @@
       "documentationUrl": "https://openrouter.ai/models",
       "id": "openrouter",
       "logo": "https://models.dev/logos/openrouter.svg",
-      "modelCount": 384,
+      "modelCount": 383,
       "name": "OpenRouter",
       "protocol": "openai",
       "responses": false
@@ -2461,7 +2461,7 @@
       "documentationUrl": "https://www.sandbase.ai/docs/model-api-reference/llm-models",
       "id": "sandbase",
       "logo": "https://models.dev/logos/sandbase.svg",
-      "modelCount": 10,
+      "modelCount": 11,
       "name": "SandBase",
       "protocol": "openai",
       "responses": false
@@ -2785,7 +2785,7 @@
       "documentationUrl": "https://intl.cloud.tencent.com/document/product/1300/81315",
       "id": "tencent-token-plan-intl",
       "logo": "https://models.dev/logos/tencent-token-plan-intl.svg",
-      "modelCount": 18,
+      "modelCount": 19,
       "name": "Tencent Token Plan (International)",
       "protocol": "openai",
       "responses": false
@@ -2946,7 +2946,7 @@
       "documentationUrl": "https://trustedrouter.com/docs",
       "id": "trustedrouter",
       "logo": "https://models.dev/logos/trustedrouter.svg",
-      "modelCount": 244,
+      "modelCount": 238,
       "name": "TrustedRouter",
       "protocol": "openai",
       "responses": false
@@ -3063,7 +3063,7 @@
       "documentationUrl": "https://github.com/vercel/ai/tree/5eb85cc45a259553501f535b8ac79a77d0e79223/packages/gateway",
       "id": "vercel",
       "logo": "https://models.dev/logos/vercel.svg",
-      "modelCount": 427,
+      "modelCount": 426,
       "name": "Vercel AI Gateway",
       "responses": false
     },
@@ -3352,9 +3352,9 @@
     }
   ],
   "source": {
-    "catalogSha256": "de4c2e6434669db7c5719213c21911ebb4d93b376ca35f87b16acb6aeba8a953",
-    "generatedAt": "2026-12-31T10:59:35Z",
+    "catalogSha256": "257fca5977042444772613d5d63aed88b111d390a89bfea85404171170b5a312",
+    "generatedAt": "2027-01-01T11:09:12Z",
     "repository": "https://github.com/anomalyco/models.dev",
-    "revision": "fea4a0fa589797c71f59ba80bf27c606273eae91"
+    "revision": "b26a211b2c5bd9e73291dc90dc365265a5ce9b3b"
   }
 }
