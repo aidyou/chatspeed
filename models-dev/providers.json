@@ -15,7 +15,7 @@
       "documentationUrl": "https://abacus.ai/help/api",
       "id": "abacus",
       "logo": "https://models.dev/logos/abacus.svg",
-      "modelCount": 90,
+      "modelCount": 91,
       "name": "Abacus",
       "protocol": "openai",
       "responses": false
@@ -285,7 +285,7 @@
       "documentationUrl": "https://developer.amd.com.cn/radeon/tokenfactory",
       "id": "amd",
       "logo": "https://models.dev/logos/amd.svg",
-      "modelCount": 13,
+      "modelCount": 12,
       "name": "AMD Token Factory (China)",
       "protocol": "openai",
       "responses": false
@@ -683,7 +683,7 @@
       "documentationUrl": "https://api.cortecs.ai/v1/models",
       "id": "cortecs",
       "logo": "https://models.dev/logos/cortecs.svg",
-      "modelCount": 116,
+      "modelCount": 117,
       "name": "Cortecs",
       "protocol": "openai",
       "responses": false
@@ -732,7 +732,7 @@
       "documentationUrl": "https://deepinfra.com/models",
       "id": "deepinfra",
       "logo": "https://models.dev/logos/deepinfra.svg",
-      "modelCount": 82,
+      "modelCount": 79,
       "name": "Deep Infra",
       "responses": false
     },
@@ -1141,7 +1141,7 @@
       "documentationUrl": "https://huggingface.co/docs/inference-providers",
       "id": "huggingface",
       "logo": "https://models.dev/logos/huggingface.svg",
-      "modelCount": 111,
+      "modelCount": 110,
       "name": "Hugging Face",
       "protocol": "huggingface",
       "responses": false
@@ -1391,7 +1391,7 @@
       "documentationUrl": "https://kilo.ai",
       "id": "kilo",
       "logo": "https://models.dev/logos/kilo.svg",
-      "modelCount": 477,
+      "modelCount": 480,
       "name": "Kilo Gateway",
       "protocol": "openai",
       "responses": false
@@ -1491,7 +1491,7 @@
       "documentationUrl": "https://kunavo.com/docs/quickstart?utm_source=models.dev&utm_medium=directory",
       "id": "kunavo",
       "logo": "https://models.dev/logos/kunavo.svg",
-      "modelCount": 23,
+      "modelCount": 26,
       "name": "Kunavo",
       "protocol": "openai",
       "responses": false
@@ -1521,7 +1521,7 @@
       "documentationUrl": "https://llmgateway.io/docs",
       "id": "llmgateway",
       "logo": "https://models.dev/logos/llmgateway.svg",
-      "modelCount": 246,
+      "modelCount": 244,
       "name": "DevPass (LLM Gateway)",
       "protocol": "openai",
       "responses": false
@@ -1531,7 +1531,7 @@
       "documentationUrl": "https://llmgateway.io/docs",
       "id": "llmgateway-providers",
       "logo": "https://models.dev/logos/llmgateway-providers.svg",
-      "modelCount": 592,
+      "modelCount": 588,
       "name": "LLM Gateway",
       "protocol": "openai",
       "responses": false
@@ -2090,7 +2090,7 @@
       "documentationUrl": "https://openrouter.ai/models",
       "id": "openrouter",
       "logo": "https://models.dev/logos/openrouter.svg",
-      "modelCount": 383,
+      "modelCount": 385,
       "name": "OpenRouter",
       "protocol": "openai",
       "responses": false
@@ -2361,7 +2361,7 @@
       "documentationUrl": "https://requesty.ai/solution/llm-routing/models",
       "id": "requesty",
       "logo": "https://models.dev/logos/requesty.svg",
-      "modelCount": 242,
+      "modelCount": 214,
       "name": "Requesty",
       "protocol": "openai",
       "responses": false
@@ -2581,7 +2581,7 @@
       "documentationUrl": "https://sparrowcodes.com/models",
       "id": "sparrowcodes",
       "logo": "https://models.dev/logos/sparrowcodes.svg",
-      "modelCount": 19,
+      "modelCount": 74,
       "name": "SparrowCodes",
       "protocol": "openai",
       "responses": false
@@ -2742,7 +2742,7 @@
       "documentationUrl": "https://teapotrouter.com/docs",
       "id": "teapot-router",
       "logo": "https://models.dev/logos/teapot-router.svg",
-      "modelCount": 7,
+      "modelCount": 13,
       "name": "Teapot Router",
       "protocol": "openai",
       "responses": false
@@ -2835,7 +2835,7 @@
       "documentationUrl": "https://therouter.ai/docs/quickstart/",
       "id": "therouter",
       "logo": "https://models.dev/logos/therouter.svg",
-      "modelCount": 2,
+      "modelCount": 7,
       "name": "TheRouter",
       "protocol": "openai",
       "responses": false
@@ -3063,7 +3063,7 @@
       "documentationUrl": "https://github.com/vercel/ai/tree/5eb85cc45a259553501f535b8ac79a77d0e79223/packages/gateway",
       "id": "vercel",
       "logo": "https://models.dev/logos/vercel.svg",
-      "modelCount": 426,
+      "modelCount": 427,
       "name": "Vercel AI Gateway",
       "responses": false
     },
@@ -3352,9 +3352,9 @@
     }
   ],
   "source": {
-    "catalogSha256": "257fca5977042444772613d5d63aed88b111d390a89bfea85404171170b5a312",
-    "generatedAt": "2027-01-01T11:09:12Z",
+    "catalogSha256": "0110a789b1e1a62aeae85217bc35ead1c2b20d83d0ed9aff29d78f881636460c",
+    "generatedAt": "2027-01-02T10:26:48Z",
     "repository": "https://github.com/anomalyco/models.dev",
-    "revision": "b26a211b2c5bd9e73291dc90dc365265a5ce9b3b"
+    "revision": "111565ce47a8edd9719dc09e4fac1caec36363e4"
   }
 }
